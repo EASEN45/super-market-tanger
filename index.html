@@ -29,8 +29,8 @@
             --accent-gold-soft: #fef08a;
             --apple-gold-soft: #f5e6b3;
             --ivory: #fbfaf6;
-            --glass-bg: rgba(255, 255, 255, 0.72);
-            --glass-border: rgba(255, 255, 255, 0.88);
+            --glass-bg: #ffffff;
+            --glass-border: #e2e8f0;
             --card-shadow: 0 14px 32px rgba(15, 23, 42, 0.08);
             --radius-premium: 24px;
             --header-height: 74px;
@@ -57,7 +57,7 @@
         }
 
         body {
-            background: linear-gradient(180deg, #ffffff 0%, #f8fafc 55%, #f1f5f9 100%);
+            background-color: #f8fafc;
             color: #1e293b;
             width: 100%;
             min-height: 100dvh;
@@ -66,7 +66,7 @@
         }
 
         /* ========================================================
-           الهيدر الثابت المتوافق مع الهواتف (iOS & Android)
+           الهيدر الثابت المتوافق مع الهواتف (iOS & Android) — لون سادة صريح
            ======================================================== */
         .custom-premium-header {
             position: fixed;
@@ -78,12 +78,10 @@
             padding-top: var(--safe-top);
             padding-left: calc(16px + var(--safe-left));
             padding-right: calc(16px + var(--safe-right));
-            background: rgba(11, 63, 59, 0.94);
-            backdrop-filter: blur(20px) saturate(180%);
-            -webkit-backdrop-filter: blur(20px) saturate(180%);
-            border-bottom: 2px solid rgba(234, 179, 8, 0.35);
+            background-color: #0b3f3b;
+            border-bottom: 2px solid #eab308;
             z-index: 9000;
-            box-shadow: 0 8px 28px rgba(11, 63, 59, 0.18);
+            box-shadow: 0 8px 24px rgba(2, 6, 23, 0.18);
             display: flex;
             align-items: center;
         }
@@ -100,8 +98,8 @@
         }
 
         .menu-trigger-btn {
-            background: rgba(255, 255, 255, 0.06);
-            border: 1px solid rgba(254, 240, 138, 0.22);
+            background-color: #052623;
+            border: 1px solid #eab308;
             border-radius: 14px;
             width: 44px;
             height: 44px;
@@ -112,18 +110,18 @@
             justify-content: center;
             gap: 5px;
             touch-action: manipulation;
-            transition: transform 0.25s var(--ease-apple), background 0.25s var(--ease-apple);
+            transition: transform 0.25s var(--ease-apple), background-color 0.25s var(--ease-apple);
         }
 
         .menu-trigger-btn:active {
             transform: scale(0.94);
-            background: rgba(255, 255, 255, 0.14);
+            background-color: #0f766e;
         }
 
         .menu-trigger-btn .bar {
             width: 22px;
             height: 2.5px;
-            background-color: var(--accent-gold-soft);
+            background-color: #fef08a;
             border-radius: 99px;
             display: block;
         }
@@ -147,24 +145,22 @@
         .brand-logo .main-title {
             font-size: 22px;
             font-weight: 900;
-            color: var(--accent-gold-soft);
+            color: #fef08a;
             letter-spacing: 0.5px;
             line-height: 1.15;
-            text-shadow: 0 0 14px rgba(234, 179, 8, 0.35);
         }
 
         .brand-logo .logo-divider {
             width: 44px;
-            height: 1px;
-            background: linear-gradient(90deg, transparent, var(--accent-gold), transparent);
+            height: 2px;
+            background-color: #eab308;
             margin: 4px 0 3px;
-            opacity: 0.85;
         }
 
         .brand-logo .sub-title {
             font-size: 10px;
             font-weight: 600;
-            color: #cbd5e1;
+            color: #f8fafc;
             letter-spacing: 3px;
             line-height: 1;
         }
@@ -176,8 +172,8 @@
             align-items: center;
             justify-content: center;
             gap: 8px;
-            background: var(--accent-gold);
-            color: var(--primary-dark);
+            background-color: #eab308;
+            color: #042f2e;
             border: none;
             padding: 9px 16px;
             border-radius: 999px;
@@ -186,22 +182,22 @@
             cursor: pointer;
             white-space: nowrap;
             touch-action: manipulation;
-            box-shadow: 0 4px 14px rgba(234, 179, 8, 0.35);
-            transition: transform 0.28s var(--ease-spring), background 0.25s var(--ease-apple), box-shadow 0.28s var(--ease-apple);
+            box-shadow: 0 4px 12px rgba(2, 6, 23, 0.2);
+            transition: transform 0.28s var(--ease-spring), background-color 0.25s var(--ease-apple), box-shadow 0.28s var(--ease-apple);
         }
 
         #main-basket-btn:active {
             transform: scale(0.95);
-            background: #facc15;
+            background-color: #facc15;
         }
 
         #main-basket-btn.basket-catch-pulse {
             transform: scale(1.1);
-            box-shadow: 0 0 0 5px rgba(254, 240, 138, 0.4), 0 10px 24px rgba(234, 179, 8, 0.55);
+            box-shadow: 0 0 0 4px #fef08a, 0 10px 20px rgba(2, 6, 23, 0.28);
         }
 
         #main-basket-count {
-            background: var(--primary-dark);
+            background-color: #042f2e;
             color: #ffffff;
             min-width: 22px;
             height: 22px;
@@ -222,25 +218,20 @@
         }
 
         /* ========================================================
-           القائمة العائمة الفخمة طراز iPhone 18 Pro Max Dock
+           القائمة العائمة الفخمة طراز iPhone 18 Pro Max Dock — لون سادة
            ======================================================== */
         #tanqar-core-floating-dock {
             position: fixed;
             bottom: calc(18px + var(--safe-bottom));
             left: 50%;
             transform: translate(-50%, 140%) scale(0.92);
-            max-width: min(780px, calc(100vw - 20px));
+            max-width: min(880px, calc(100vw - 20px));
             width: max-content;
             padding: 8px 10px;
             border-radius: 999px;
-            background: linear-gradient(135deg, rgba(5, 38, 35, 0.88) 0%, rgba(11, 63, 59, 0.82) 100%);
-            backdrop-filter: blur(32px) saturate(210%);
-            -webkit-backdrop-filter: blur(32px) saturate(210%);
-            border: 1.5px solid rgba(254, 240, 138, 0.4);
-            box-shadow:
-                0 24px 50px rgba(2, 6, 23, 0.38),
-                0 0 20px rgba(234, 179, 8, 0.15),
-                inset 0 1.5px 0 rgba(255, 255, 255, 0.3);
+            background-color: #052623;
+            border: 1.5px solid #eab308;
+            box-shadow: 0 18px 38px rgba(2, 6, 23, 0.34);
             z-index: 8500;
             display: flex;
             align-items: center;
@@ -269,9 +260,9 @@
         .core-dock-pill {
             position: relative;
             flex: 0 0 auto;
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            background: rgba(255, 255, 255, 0.07);
-            color: #f1f5f9;
+            border: 1px solid #0f766e;
+            background-color: #0b3f3b;
+            color: #f8fafc;
             padding: 8px 16px;
             border-radius: 999px;
             font-size: 13px;
@@ -280,7 +271,7 @@
             white-space: nowrap;
             touch-action: manipulation;
             transition:
-                background 0.3s var(--ease-apple),
+                background-color 0.3s var(--ease-apple),
                 color 0.3s var(--ease-apple),
                 transform 0.26s var(--ease-spring),
                 border-color 0.3s var(--ease-apple),
@@ -288,7 +279,7 @@
         }
 
         .core-dock-pill:hover {
-            background: rgba(255, 255, 255, 0.16);
+            background-color: #0f766e;
             color: #ffffff;
             transform: translateY(-2px);
         }
@@ -298,21 +289,19 @@
         }
 
         .core-dock-pill.is-active {
-            background: linear-gradient(135deg, #fef08a 0%, #eab308 100%);
-            color: var(--primary-dark);
-            border-color: rgba(255, 255, 255, 0.85);
-            box-shadow: 0 6px 20px rgba(234, 179, 8, 0.45);
+            background-color: #eab308;
+            color: #042f2e;
+            border-color: #fef08a;
+            box-shadow: 0 6px 16px rgba(2, 6, 23, 0.25);
         }
 
         /* ========================================================
-           القائمة الجانبية الرئيسية المنظمة
+           القائمة الجانبية الرئيسية المنظمة — لون سادة
            ======================================================== */
         .side-menu-backdrop {
             position: fixed;
             inset: 0;
-            background: rgba(2, 6, 23, 0.55);
-            backdrop-filter: blur(5px);
-            -webkit-backdrop-filter: blur(5px);
+            background-color: rgba(2, 6, 23, 0.65);
             z-index: 9990;
             opacity: 0;
             pointer-events: none;
@@ -334,8 +323,8 @@
             padding-bottom: calc(24px + var(--safe-bottom));
             padding-right: calc(18px + var(--safe-right));
             padding-left: 18px;
-            background: linear-gradient(160deg, var(--header-bg) 0%, #062825 100%);
-            border-left: 1px solid rgba(254, 240, 138, 0.22);
+            background-color: #0b3f3b;
+            border-left: 2px solid #eab308;
             box-shadow: -12px 0 36px rgba(2, 6, 23, 0.35);
             z-index: 9995;
             transform: translateX(100%);
@@ -353,13 +342,13 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            border-bottom: 1px solid rgba(254, 240, 138, 0.18);
+            border-bottom: 1px solid #0f766e;
             padding-bottom: 14px;
             margin-bottom: 16px;
         }
 
         .side-menu-header h3 {
-            color: var(--accent-gold-soft);
+            color: #fef08a;
             font-size: 19px;
             font-weight: 800;
             letter-spacing: 0.2px;
@@ -369,8 +358,8 @@
             width: 36px;
             height: 36px;
             border-radius: 12px;
-            background: rgba(255, 255, 255, 0.08);
-            border: 1px solid rgba(254, 240, 138, 0.25);
+            background-color: #052623;
+            border: 1px solid #eab308;
             color: #ffffff;
             font-size: 16px;
             font-weight: 700;
@@ -383,7 +372,7 @@
 
         .side-menu-close:active {
             transform: scale(0.92);
-            background: #ef4444;
+            background-color: #dc2626;
         }
 
         .side-menu-list {
@@ -399,8 +388,8 @@
             position: relative;
             overflow: hidden;
             width: 100%;
-            background: rgba(255, 255, 255, 0.06);
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            background-color: #052623;
+            border: 1px solid #0f766e;
             color: #f8fafc;
             padding: 12px 15px;
             border-radius: 14px;
@@ -412,19 +401,19 @@
             align-items: center;
             justify-content: space-between;
             touch-action: manipulation;
-            transition: background 0.22s ease, transform 0.22s ease, color 0.22s ease, border-color 0.22s ease;
+            transition: background-color 0.22s ease, transform 0.22s ease, color 0.22s ease, border-color 0.22s ease;
         }
 
         .side-menu-btn:hover,
         .side-menu-btn:active {
-            background: rgba(234, 179, 8, 0.16);
-            border-color: rgba(254, 240, 138, 0.45);
-            color: var(--accent-gold-soft);
+            background-color: #0f766e;
+            border-color: #eab308;
+            color: #fef08a;
             transform: translateX(-3px);
         }
 
         .side-menu-arrow {
-            color: rgba(254, 240, 138, 0.72);
+            color: #fef08a;
             font-size: 14px;
             font-weight: 800;
         }
@@ -432,23 +421,135 @@
         .side-menu-section-label {
             font-size: 11px;
             font-weight: 800;
-            color: #99f6e4;
+            color: #fef08a;
             padding: 10px 6px 4px;
             letter-spacing: 0.4px;
-            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            border-top: 1px solid #0f766e;
             margin-top: 4px;
         }
 
         /* ========================================================
-           السلايدر الرئيسي
+           سلايدر الفئات العلوي الفخم — حركة ناعمة وسلسة وألوان سادة
+           ======================================================== */
+        .top-categories-marquee-bar {
+            width: 100%;
+            background-color: #052623;
+            border-bottom: 2px solid #eab308;
+            padding: 12px 0;
+            position: relative;
+            z-index: 2000;
+        }
+
+        .top-categories-marquee-inner {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .top-cat-slider-nav {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border: 1.5px solid #eab308;
+            background-color: #0b3f3b;
+            color: #fef08a;
+            font-size: 16px;
+            font-weight: 900;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            touch-action: manipulation;
+            transition: background-color 0.25s var(--ease-apple), color 0.25s var(--ease-apple), transform 0.25s var(--ease-spring);
+        }
+
+        .top-cat-slider-nav:hover {
+            background-color: #eab308;
+            color: #042f2e;
+            transform: scale(1.06);
+        }
+
+        .top-cat-slider-nav:active {
+            transform: scale(0.92);
+        }
+
+        .top-categories-track {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+            scroll-snap-type: x proximity;
+            scrollbar-width: none;
+            padding: 2px 4px;
+        }
+
+        .top-categories-track::-webkit-scrollbar {
+            display: none;
+        }
+
+        .top-cat-slide-chip {
+            flex: 0 0 auto;
+            scroll-snap-align: start;
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            background-color: #0b3f3b;
+            color: #ffffff;
+            border: 1.5px solid #0f766e;
+            border-radius: 999px;
+            padding: 6px 14px 6px 8px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            white-space: nowrap;
+            touch-action: manipulation;
+            transition: background-color 0.3s var(--ease-apple), color 0.3s var(--ease-apple), border-color 0.3s var(--ease-apple), transform 0.28s var(--ease-spring);
+        }
+
+        .top-cat-slide-chip img {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            object-fit: cover;
+            background-color: #ffffff;
+            border: 1.5px solid #eab308;
+            flex-shrink: 0;
+        }
+
+        .top-cat-slide-chip:hover {
+            background-color: #0f766e;
+            border-color: #eab308;
+            color: #fef08a;
+            transform: translateY(-2px);
+        }
+
+        .top-cat-slide-chip.is-active {
+            background-color: #eab308;
+            border-color: #fef08a;
+            color: #042f2e;
+        }
+
+        .top-cat-slide-chip:active {
+            transform: scale(0.95);
+        }
+
+        /* ========================================================
+           السلايدر الرئيسي الذكي (عروض + منتجات مهمة ومتوفرة) — لون سادة
            ======================================================== */
         .magic-slider-wrapper {
             width: 100%;
-            height: 440px;
+            height: 460px;
             position: relative;
             overflow: hidden;
             margin-bottom: 24px;
-            box-shadow: 0 16px 40px rgba(15, 23, 42, 0.12);
+            box-shadow: 0 14px 32px rgba(2, 6, 23, 0.16);
+            background-color: #042f2e;
         }
 
         #main-dynamic-slide {
@@ -459,13 +560,13 @@
             position: absolute;
             inset: 0;
             z-index: 1;
-            transition: opacity 0.6s ease-in-out;
+            transition: opacity 0.55s ease-in-out, transform 6s ease-out;
         }
 
         .slider-overlay-gradient {
             position: absolute;
             inset: 0;
-            background: linear-gradient(135deg, rgba(11, 63, 59, 0.65) 0%, rgba(2, 6, 23, 0.45) 100%);
+            background-color: rgba(4, 47, 46, 0.72);
             z-index: 2;
         }
 
@@ -476,45 +577,205 @@
             align-items: center;
             justify-content: center;
             text-align: center;
-            padding: 16px;
+            padding: 18px;
             z-index: 3;
         }
 
         #magic-text-container {
-            background: rgba(255, 255, 255, 0.14);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-            padding: 28px 34px;
-            border-radius: 26px;
-            max-width: 680px;
+            background-color: #052623;
+            padding: 26px 32px;
+            border-radius: 28px;
+            max-width: 740px;
             width: 100%;
-            border: 1px solid rgba(255, 255, 255, 0.25);
-            box-shadow: 0 14px 32px rgba(0, 0, 0, 0.2);
+            border: 2px solid #eab308;
+            box-shadow: 0 18px 36px rgba(2, 6, 23, 0.35);
+            transition: transform 0.45s var(--ease-apple), opacity 0.4s ease;
+        }
+
+        .slider-smart-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background-color: #eab308;
+            color: #042f2e;
+            font-size: 12px;
+            font-weight: 900;
+            padding: 5px 16px;
+            border-radius: 999px;
+            margin-bottom: 12px;
+            letter-spacing: 0.2px;
+        }
+
+        .slider-offer-layout {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 22px;
+            text-align: right;
+        }
+
+        .slider-offer-layout.is-general-slide {
+            flex-direction: column;
+            text-align: center;
+            gap: 0;
+        }
+
+        .slider-product-thumb-box {
+            width: 132px;
+            height: 132px;
+            border-radius: 22px;
+            background-color: #ffffff;
+            padding: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            border: 2px solid #eab308;
+            box-shadow: 0 10px 22px rgba(2, 6, 23, 0.25);
+        }
+
+        .slider-product-thumb-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+        }
+
+        .slider-offer-details {
+            flex: 1;
+            min-width: 0;
         }
 
         #slider-main-title {
-            font-size: 32px;
-            margin-bottom: 10px;
+            font-size: 29px;
+            margin-bottom: 8px;
             font-weight: 900;
             color: #ffffff;
-            text-shadow: 0 3px 12px rgba(0, 0, 0, 0.35);
+            line-height: 1.25;
         }
 
         #magic-line {
             width: 64px;
             height: 3px;
-            background: linear-gradient(90deg, transparent, var(--accent-gold), transparent);
-            margin: 0 auto 14px;
+            background-color: #eab308;
+            margin: 0 auto 12px;
+        }
+
+        .slider-offer-layout:not(.is-general-slide) #magic-line {
+            margin: 0 0 10px 0;
         }
 
         #slider-sub-title {
-            font-size: 16px;
+            font-size: 15.5px;
             font-weight: 600;
             color: #f8fafc;
+            line-height: 1.5;
+        }
+
+        .slider-offer-actions {
+            margin-top: 14px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .slider-price-chip {
+            background-color: #0b3f3b;
+            border: 1.5px solid #eab308;
+            color: #fef08a;
+            padding: 7px 16px;
+            border-radius: 999px;
+            font-size: 16px;
+            font-weight: 900;
+        }
+
+        .slider-price-chip del {
+            color: #cbd5e1;
+            font-size: 12.5px;
+            font-weight: 600;
+            margin-left: 6px;
+        }
+
+        .slider-cta-btn {
+            background-color: #eab308;
+            color: #042f2e;
+            border: none;
+            padding: 8px 18px;
+            border-radius: 999px;
+            font-size: 13.5px;
+            font-weight: 900;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.25s var(--ease-spring), background-color 0.2s ease;
+        }
+
+        .slider-cta-btn:hover {
+            background-color: #facc15;
+        }
+
+        .slider-cta-btn:active {
+            transform: scale(0.94);
+        }
+
+        .slider-go-category-btn {
+            background-color: #0f766e;
+            color: #ffffff;
+            border: 1.5px solid #fef08a;
+            padding: 8px 16px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: transform 0.25s var(--ease-spring), background-color 0.2s ease, color 0.2s ease;
+        }
+
+        .slider-go-category-btn:hover {
+            background-color: #ffffff;
+            color: #042f2e;
+        }
+
+        .slider-go-category-btn:active {
+            transform: scale(0.94);
+        }
+
+        .slider-dots-bar {
+            position: absolute;
+            bottom: 14px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 4;
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            background-color: #052623;
+            padding: 6px 12px;
+            border-radius: 999px;
+            border: 1px solid #eab308;
+        }
+
+        .slider-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 999px;
+            border: none;
+            background-color: #64748b;
+            cursor: pointer;
+            transition: width 0.3s var(--ease-apple), background-color 0.3s ease;
+        }
+
+        .slider-dot.active {
+            width: 24px;
+            background-color: #eab308;
         }
 
         /* ========================================================
-           شريط البحث السريع
+           شريط البحث السريع — لون سادة
            ======================================================== */
         #tanqar-liquid-search-wrapper {
             position: relative;
@@ -539,24 +800,24 @@
             flex: 1;
             display: flex;
             align-items: center;
-            background: linear-gradient(135deg, rgba(11, 63, 59, 0.92) 0%, rgba(4, 47, 46, 0.96) 100%);
-            border: 1.5px solid rgba(254, 240, 138, 0.35);
+            background-color: #0b3f3b;
+            border: 1.5px solid #eab308;
             border-radius: 999px;
             padding: 0 14px;
             height: 48px;
-            box-shadow: 0 10px 26px rgba(11, 63, 59, 0.18);
+            box-shadow: 0 8px 20px rgba(2, 6, 23, 0.14);
             transition: border-color 0.25s ease, box-shadow 0.25s ease;
         }
 
         .liquid-search-bar-outer.focused .liquid-search-field {
-            border-color: var(--accent-gold);
-            box-shadow: 0 12px 30px rgba(11, 63, 59, 0.26), 0 0 0 3px rgba(234, 179, 8, 0.2);
+            border-color: #fef08a;
+            box-shadow: 0 10px 24px rgba(11, 63, 59, 0.22);
         }
 
         .liquid-search-icon {
             display: inline-flex;
             align-items: center;
-            color: var(--accent-gold-soft);
+            color: #fef08a;
             margin-left: 10px;
         }
 
@@ -571,7 +832,7 @@
         }
 
         #tanqarSearchInput::placeholder {
-            color: rgba(226, 232, 240, 0.65);
+            color: #cbd5e1;
             font-weight: 500;
         }
 
@@ -583,8 +844,8 @@
             height: 24px;
             border-radius: 50%;
             border: none;
-            background: rgba(254, 240, 138, 0.25);
-            color: #ffffff;
+            background-color: #eab308;
+            color: #042f2e;
             font-size: 12px;
             font-weight: 800;
             cursor: pointer;
@@ -596,9 +857,9 @@
 
         .liquid-cancel-btn {
             display: none;
-            background: var(--header-bg);
-            border: 1px solid rgba(234, 179, 8, 0.4);
-            color: var(--accent-gold-soft);
+            background-color: #0b3f3b;
+            border: 1px solid #eab308;
+            color: #fef08a;
             font-size: 13px;
             font-weight: 700;
             cursor: pointer;
@@ -617,10 +878,10 @@
             top: calc(100% + 8px);
             left: 16px;
             right: 16px;
-            background: #ffffff;
-            border: 1.5px solid rgba(11, 63, 59, 0.16);
+            background-color: #ffffff;
+            border: 1.5px solid #0b3f3b;
             border-radius: 22px;
-            box-shadow: 0 22px 48px rgba(15, 23, 42, 0.18);
+            box-shadow: 0 20px 44px rgba(15, 23, 42, 0.18);
             max-height: 380px;
             overflow-y: auto;
             z-index: 2000;
@@ -639,13 +900,13 @@
             margin-bottom: 6px;
             border-radius: 16px;
             cursor: pointer;
-            background: #f8fafc;
+            background-color: #f8fafc;
             border: 1px solid #e2e8f0;
-            transition: background 0.2s ease, transform 0.2s ease;
+            transition: background-color 0.2s ease, transform 0.2s ease;
         }
 
         .liquid-result-item:hover {
-            background: #f0fdf4;
+            background-color: #f0fdfa;
             transform: translateX(-3px);
         }
 
@@ -659,7 +920,7 @@
             width: 42px;
             height: 42px;
             border-radius: 10px;
-            background: #ffffff;
+            background-color: #ffffff;
             border: 1px solid #e2e8f0;
             display: flex;
             align-items: center;
@@ -681,7 +942,7 @@
         }
 
         .liquid-item-title mark {
-            background: rgba(234, 179, 8, 0.35);
+            background-color: #fef08a;
             color: #042f2e;
             font-weight: 900;
             padding: 0 4px;
@@ -691,11 +952,16 @@
         .liquid-item-btn {
             font-size: 11px;
             font-weight: 800;
-            color: var(--primary-solid);
-            background: #ccfbf1;
+            color: #042f2e;
+            background-color: #ccfbf1;
             padding: 5px 12px;
             border-radius: 999px;
             white-space: nowrap;
+        }
+
+        .liquid-item-btn.unavailable {
+            color: #b91c1c;
+            background-color: #fee2e2;
         }
 
         .liquid-empty-state {
@@ -707,17 +973,17 @@
         }
 
         @keyframes highlightPulse {
-            0% { box-shadow: 0 0 0 0 rgba(234, 179, 8, 0.85); }
-            100% { box-shadow: 0 0 0 14px rgba(234, 179, 8, 0); }
+            0% { box-shadow: 0 0 0 0 #eab308; }
+            100% { box-shadow: 0 0 0 12px rgba(234, 179, 8, 0); }
         }
 
         .highlight-product-gold {
             animation: highlightPulse 1.1s ease-out 2;
-            border-color: var(--accent-gold) !important;
+            border-color: #eab308 !important;
         }
 
         /* ========================================================
-           الحاوية الرئيسية والأقسام السريعة والمنتجات
+           الحاوية الرئيسية والأقسام السريعة والمنتجات — لون سادة
            ======================================================== */
         .main-container {
             max-width: 1240px;
@@ -730,13 +996,9 @@
             margin: 26px auto 36px;
             padding: 18px 16px 20px;
             border-radius: 30px;
-            background: rgba(255, 255, 255, 0.68);
-            backdrop-filter: blur(22px) saturate(175%);
-            -webkit-backdrop-filter: blur(22px) saturate(175%);
-            border: 1px solid rgba(255, 255, 255, 0.92);
-            box-shadow:
-                0 16px 36px rgba(15, 23, 42, 0.05),
-                inset 0 1px 0 rgba(255, 255, 255, 0.96);
+            background-color: #ffffff;
+            border: 1.5px solid #e2e8f0;
+            box-shadow: 0 12px 28px rgba(15, 23, 42, 0.06);
         }
 
         .tanqar-liquid-head {
@@ -750,7 +1012,7 @@
         .tanqar-liquid-title {
             font-size: 20px;
             font-weight: 900;
-            color: var(--primary-dark);
+            color: #042f2e;
             display: inline-flex;
             align-items: center;
             gap: 10px;
@@ -761,7 +1023,7 @@
             width: 5px;
             height: 22px;
             border-radius: 99px;
-            background: linear-gradient(180deg, var(--primary-solid), var(--accent-gold));
+            background-color: #0f766e;
         }
 
         .tanqar-liquid-sub {
@@ -787,9 +1049,9 @@
         @media (min-width: 992px) {
             .tanqar-liquid-grid {
                 display: grid;
-                grid-template-columns: repeat(6, minmax(0, 1fr));
+                grid-template-columns: repeat(7, minmax(0, 1fr));
                 overflow-x: visible;
-                gap: 16px;
+                gap: 14px;
                 padding: 6px 0 4px;
             }
             .tanqar-liquid-sub {
@@ -798,24 +1060,19 @@
         }
 
         .liquid-cat-card {
-            --liq-tint: rgba(15, 118, 110, 0.11);
+            --liq-tint: #f0fdfa;
             --liq-accent: #0f766e;
-            --liq-glow: rgba(15, 118, 110, 0.18);
-            --liq-border: rgba(15, 118, 110, 0.16);
+            --liq-glow: #ccfbf1;
+            --liq-border: #cbd5e1;
 
             position: relative;
-            flex: 0 0 130px;
+            flex: 0 0 128px;
             scroll-snap-align: start;
             border-radius: 36px 24px 36px 24px;
-            padding: 16px 12px 15px;
-            background: rgba(255, 255, 255, 0.78);
-            backdrop-filter: blur(20px) saturate(170%);
-            -webkit-backdrop-filter: blur(20px) saturate(170%);
-            border: 1px solid var(--liq-border);
-            box-shadow:
-                0 12px 26px rgba(15, 23, 42, 0.05),
-                0 0 0 1px rgba(255, 255, 255, 0.75),
-                inset 0 1px 0 rgba(255, 255, 255, 0.95);
+            padding: 16px 10px 15px;
+            background-color: #f8fafc;
+            border: 1.5px solid var(--liq-border);
+            box-shadow: 0 8px 20px rgba(15, 23, 42, 0.05);
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -840,6 +1097,12 @@
             transform: translateY(0) scale(1);
         }
 
+        .liquid-cat-card:hover {
+            background-color: #ffffff;
+            border-color: #0f766e;
+            transform: translateY(-4px);
+        }
+
         .liquid-cat-orb {
             position: relative;
             z-index: 2;
@@ -847,9 +1110,9 @@
             height: 68px;
             border-radius: 26px 18px 26px 18px;
             padding: 3px;
-            background: rgba(255, 255, 255, 0.95);
-            border: 1px solid var(--liq-border);
-            box-shadow: 0 8px 18px rgba(15, 23, 42, 0.07);
+            background-color: #ffffff;
+            border: 1.5px solid #0f766e;
+            box-shadow: 0 6px 14px rgba(15, 23, 42, 0.06);
             overflow: hidden;
             transition: transform 0.26s var(--ease-spring), border-color 0.22s ease;
         }
@@ -859,7 +1122,7 @@
             height: 100%;
             object-fit: cover;
             border-radius: 22px 15px 22px 15px;
-            background: #ffffff;
+            background-color: #ffffff;
             display: block;
         }
 
@@ -874,15 +1137,15 @@
         }
 
         .bakery-hero-card {
-            background: linear-gradient(135deg, #0f172a 0%, #042f2e 100%);
+            background-color: #042f2e;
             border-radius: var(--radius-premium);
             margin: 34px 0;
             display: flex;
             align-items: center;
             justify-content: space-between;
             overflow: hidden;
-            box-shadow: 0 20px 44px rgba(2, 6, 23, 0.18);
-            border: 1px solid rgba(254, 240, 138, 0.16);
+            box-shadow: 0 16px 34px rgba(2, 6, 23, 0.16);
+            border: 2px solid #0f766e;
         }
 
         .bakery-hero-content {
@@ -892,7 +1155,7 @@
         }
 
         .bakery-hero-content .badge {
-            background: linear-gradient(90deg, var(--accent-gold), #d97706);
+            background-color: #eab308;
             color: #042f2e;
             padding: 5px 16px;
             border-radius: 999px;
@@ -905,12 +1168,12 @@
         .bakery-hero-content h2 {
             font-size: 28px;
             font-weight: 900;
-            color: #fde047;
+            color: #fef08a;
             margin-bottom: 10px;
         }
 
         .bakery-hero-content p {
-            color: #e2e8f0;
+            color: #f8fafc;
             font-size: 15px;
         }
 
@@ -925,6 +1188,100 @@
 
         .core-category-section {
             scroll-margin-top: 94px;
+            margin-top: 46px;
+        }
+
+        /* ========================================================
+           بانرات عناوين الفئات الرئيسية بصور ممتدة متناسقة مع الهواتف — لون سادة
+           ======================================================== */
+        .category-hero-banner {
+            position: relative;
+            width: 100%;
+            min-height: 210px;
+            border-radius: 28px;
+            overflow: hidden;
+            margin-bottom: 24px;
+            display: flex;
+            align-items: flex-end;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            box-shadow: 0 14px 30px rgba(2, 6, 23, 0.14);
+            border: 2px solid #0b3f3b;
+            isolation: isolate;
+        }
+
+        .category-hero-banner::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-color: rgba(4, 47, 46, 0.72);
+            z-index: 1;
+        }
+
+        .category-hero-banner::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            right: 0;
+            left: 0;
+            height: 4px;
+            background-color: #eab308;
+            z-index: 2;
+        }
+
+        .category-hero-inner {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            padding: 26px 28px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .category-hero-tag {
+            align-self: flex-start;
+            background-color: #eab308;
+            border: 1px solid #fef08a;
+            color: #042f2e;
+            font-size: 11.5px;
+            font-weight: 900;
+            padding: 4px 14px;
+            border-radius: 999px;
+            letter-spacing: 0.3px;
+        }
+
+        .category-hero-title {
+            font-size: 28px;
+            font-weight: 900;
+            color: #ffffff;
+            line-height: 1.25;
+        }
+
+        .category-hero-desc {
+            font-size: 14.5px;
+            font-weight: 600;
+            color: #f8fafc;
+            max-width: 760px;
+            line-height: 1.6;
+        }
+
+        .category-hero-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 4px;
+        }
+
+        .category-hero-pill {
+            background-color: #052623;
+            border: 1px solid #eab308;
+            color: #fef08a;
+            font-size: 11.5px;
+            font-weight: 700;
+            padding: 3px 11px;
+            border-radius: 999px;
         }
 
         .title-decorated {
@@ -932,7 +1289,7 @@
             font-size: 28px;
             font-weight: 900;
             margin: 44px 0 20px;
-            color: var(--luxury-black);
+            color: #020617;
         }
 
         .title-decorated::after {
@@ -940,7 +1297,7 @@
             display: block;
             width: 68px;
             height: 4px;
-            background: linear-gradient(90deg, var(--primary-solid), var(--accent-gold));
+            background-color: #0f766e;
             margin: 10px auto 0;
             border-radius: 99px;
         }
@@ -963,37 +1320,31 @@
             transition:
                 transform 0.35s var(--ease-apple),
                 box-shadow 0.35s var(--ease-apple),
-                background 0.35s var(--ease-apple),
+                background-color 0.35s var(--ease-apple),
                 border-color 0.35s var(--ease-apple),
                 color 0.3s ease;
         }
 
         .filter-btn:not(.active),
         .continue-shopping-btn {
-            background: linear-gradient(145deg, rgba(255, 255, 255, 0.85), rgba(244, 247, 246, 0.7));
-            backdrop-filter: blur(18px) saturate(160%);
-            -webkit-backdrop-filter: blur(18px) saturate(160%);
-            border: 1px solid rgba(11, 63, 59, 0.15);
-            color: var(--header-deep);
+            background-color: #ffffff;
+            border: 1.5px solid #0b3f3b;
+            color: #052623;
             padding: 8px 18px;
             border-radius: 999px;
             font-size: 13px;
             font-weight: 800;
             cursor: pointer;
-            box-shadow:
-                0 8px 22px rgba(11, 63, 59, 0.07),
-                inset 0 1px 1px rgba(255, 255, 255, 0.95);
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
         }
 
         .filter-btn.active,
         .category-toggle-btn,
         .checkout-btn {
-            background: linear-gradient(135deg, #0f5c56 0%, #062e2b 100%);
-            color: var(--ivory);
-            border: 1px solid rgba(245, 230, 179, 0.35);
-            box-shadow:
-                0 10px 24px rgba(11, 63, 59, 0.22),
-                inset 0 1px 1px rgba(255, 255, 255, 0.25);
+            background-color: #0b3f3b;
+            color: #fef08a;
+            border: 1.5px solid #eab308;
+            box-shadow: 0 8px 18px rgba(11, 63, 59, 0.18);
         }
 
         .filter-btn.active {
@@ -1011,15 +1362,14 @@
         }
 
         /* ========================================================
-           تصميم بطاقة المنتجات الفخمة طراز Oppo Find X10 Ultra
-           وحركة الظهور التفاعلية بالكامل للزبون
+           تصميم بطاقة المنتجات الفخمة طراز Oppo Find X10 Ultra — لون سادة
            ======================================================== */
         .premium-product-card {
-            background: rgba(255, 255, 255, 0.92);
+            background-color: #ffffff;
             border-radius: 24px;
             padding: 16px;
-            box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
-            border: 1px solid rgba(226, 232, 240, 0.8);
+            box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+            border: 1.5px solid #e2e8f0;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
@@ -1040,33 +1390,38 @@
 
         .premium-product-card.island-visible:hover {
             transform: translateY(-8px) scale(1.02);
-            border-color: rgba(212, 175, 55, 0.65);
-            box-shadow:
-                0 22px 42px rgba(11, 63, 59, 0.16),
-                0 0 0 1px rgba(212, 175, 55, 0.35);
+            border-color: #eab308;
+            box-shadow: 0 18px 34px rgba(11, 63, 59, 0.14);
         }
 
         .premium-product-card.island-pulse {
             transform: translateY(-6px) scale(1.03);
-            border-color: var(--apple-gold);
-            box-shadow:
-                0 24px 44px rgba(11, 63, 59, 0.22),
-                0 0 0 3.5px rgba(212, 175, 55, 0.38);
+            border-color: #eab308;
+            box-shadow: 0 20px 36px rgba(11, 63, 59, 0.2);
+        }
+
+        /* تنسيق المنتج غير المتوفر */
+        .premium-product-card.is-unavailable {
+            background-color: #f8fafc;
+            border-color: #cbd5e1;
+        }
+
+        .premium-product-card.is-unavailable .product-img-frame img {
+            filter: grayscale(70%) opacity(0.68);
         }
 
         .product-img-frame {
             position: relative;
             width: 100%;
             aspect-ratio: 4 / 3;
-            background: linear-gradient(145deg, #ffffff 0%, #f1f5f9 100%);
+            background-color: #f8fafc;
             border-radius: 18px;
             overflow: hidden;
             margin-bottom: 14px;
             display: flex;
             align-items: center;
             justify-content: center;
-            border: 1px solid rgba(15, 118, 110, 0.08);
-            box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.03);
+            border: 1px solid #e2e8f0;
         }
 
         .product-img-frame img {
@@ -1076,17 +1431,51 @@
             display: block;
             padding: 8px;
             transition: transform 0.5s var(--ease-apple);
-            filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.07));
         }
 
-        .premium-product-card:hover .product-img-frame img {
+        .premium-product-card:not(.is-unavailable):hover .product-img-frame img {
             transform: scale(1.08);
+        }
+
+        .product-offer-ribbon {
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            z-index: 3;
+            background-color: #eab308;
+            color: #042f2e;
+            font-size: 10.5px;
+            font-weight: 900;
+            padding: 3px 10px;
+            border-radius: 999px;
+        }
+
+        .product-unavailable-overlay {
+            position: absolute;
+            inset: 0;
+            z-index: 4;
+            background-color: rgba(15, 23, 42, 0.52);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+        }
+
+        .product-unavailable-badge {
+            background-color: #b91c1c;
+            color: #ffffff;
+            border: 1px solid #fecaca;
+            font-size: 12px;
+            font-weight: 900;
+            padding: 6px 14px;
+            border-radius: 999px;
+            text-align: center;
         }
 
         .premium-product-card h4 {
             font-size: 14.5px;
             font-weight: 800;
-            color: var(--navy-blue);
+            color: #0f172a;
             margin-bottom: 10px;
             line-height: 1.45;
             min-height: 2.9em;
@@ -1102,17 +1491,33 @@
             align-items: center;
             margin-top: auto;
             padding-top: 6px;
+            gap: 8px;
         }
 
         .price-tag {
             font-size: 18px;
             font-weight: 900;
-            color: var(--primary-solid);
+            color: #0f766e;
+        }
+
+        .price-tag.unavailable-price {
+            color: #94a3b8;
+        }
+
+        .unavailable-status-pill {
+            font-size: 11px;
+            font-weight: 800;
+            color: #b91c1c;
+            background-color: #fee2e2;
+            border: 1px solid #fecaca;
+            padding: 5px 10px;
+            border-radius: 999px;
+            white-space: nowrap;
         }
 
         .circle-add-btn {
-            background: linear-gradient(135deg, var(--primary-solid), var(--primary-dark));
-            color: var(--accent-gold-soft);
+            background-color: #0f766e;
+            color: #fef08a;
             border: none;
             width: 40px;
             height: 40px;
@@ -1124,8 +1529,12 @@
             align-items: center;
             justify-content: center;
             touch-action: manipulation;
-            box-shadow: 0 6px 16px rgba(15, 118, 110, 0.3);
-            transition: transform 0.22s var(--ease-spring), box-shadow 0.22s ease;
+            box-shadow: 0 6px 14px rgba(15, 118, 110, 0.25);
+            transition: transform 0.22s var(--ease-spring), background-color 0.22s ease;
+        }
+
+        .circle-add-btn:hover {
+            background-color: #042f2e;
         }
 
         .circle-add-btn:active {
@@ -1156,14 +1565,10 @@
             font-size: 13.5px;
             font-weight: 800;
             cursor: pointer;
-            background: linear-gradient(145deg, rgba(255, 255, 255, 0.9), rgba(241, 245, 249, 0.75));
-            backdrop-filter: blur(18px) saturate(160%);
-            -webkit-backdrop-filter: blur(18px) saturate(160%);
-            border: 1px solid rgba(11, 63, 59, 0.18);
-            color: var(--header-deep);
-            box-shadow:
-                0 8px 20px rgba(15, 23, 42, 0.06),
-                inset 0 1px 1px rgba(255, 255, 255, 0.95);
+            background-color: #ffffff;
+            border: 1.5px solid #0b3f3b;
+            color: #052623;
+            box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
             transition:
                 transform 0.3s var(--ease-apple),
                 box-shadow 0.3s var(--ease-apple),
@@ -1173,9 +1578,8 @@
 
         .category-collapse-btn:hover {
             transform: translateY(-2px);
-            border-color: rgba(212, 175, 55, 0.55);
-            color: var(--primary-solid);
-            box-shadow: 0 12px 24px rgba(11, 63, 59, 0.11);
+            border-color: #eab308;
+            color: #0f766e;
         }
 
         .category-collapse-btn:active {
@@ -1183,22 +1587,15 @@
         }
 
         /* ========================================================
-           قسم أوقات الدوام والتواصل
+           قسم أوقات الدوام والتواصل — لون سادة
            ======================================================== */
         #services-anchor-box.apple-hours-section {
             margin: 52px auto 18px;
             padding: 28px 22px;
             border-radius: 32px;
-            background:
-                radial-gradient(circle at 12% 15%, rgba(15, 118, 110, 0.09), transparent 48%),
-                radial-gradient(circle at 88% 85%, rgba(212, 175, 55, 0.11), transparent 52%),
-                rgba(255, 255, 255, 0.78);
-            backdrop-filter: blur(28px) saturate(185%);
-            -webkit-backdrop-filter: blur(28px) saturate(185%);
-            border: 1px solid rgba(255, 255, 255, 0.94);
-            box-shadow:
-                0 22px 50px rgba(15, 23, 42, 0.06),
-                inset 0 1px 0 rgba(255, 255, 255, 0.98);
+            background-color: #ffffff;
+            border: 1.5px solid #e2e8f0;
+            box-shadow: 0 14px 32px rgba(15, 23, 42, 0.06);
             display: grid;
             grid-template-columns: 1.35fr 1fr;
             gap: 18px;
@@ -1218,17 +1615,14 @@
         }
 
         .apple-hours-card {
-            background: linear-gradient(145deg, rgba(255, 255, 255, 0.9), rgba(248, 250, 252, 0.72));
-            border: 1px solid rgba(11, 63, 59, 0.1);
+            background-color: #f8fafc;
+            border: 1.5px solid #e2e8f0;
             border-radius: 26px;
             padding: 22px 24px;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
             gap: 16px;
-            box-shadow:
-                0 10px 26px rgba(15, 23, 42, 0.04),
-                inset 0 1px 1px rgba(255, 255, 255, 0.95);
         }
 
         .apple-hours-top {
@@ -1249,19 +1643,18 @@
             width: 44px;
             height: 44px;
             border-radius: 15px;
-            background: linear-gradient(135deg, var(--header-bg), var(--header-deep));
-            color: var(--apple-gold-soft);
+            background-color: #0b3f3b;
+            color: #fef08a;
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            box-shadow: 0 8px 18px rgba(11, 63, 59, 0.2);
             flex-shrink: 0;
         }
 
         .apple-hours-title {
             font-size: 16px;
             font-weight: 900;
-            color: var(--navy-blue);
+            color: #0f172a;
             line-height: 1.25;
         }
 
@@ -1280,28 +1673,26 @@
             border-radius: 999px;
             font-size: 12px;
             font-weight: 800;
-            background: rgba(16, 185, 129, 0.12);
+            background-color: #d1fae5;
             color: #047857;
-            border: 1px solid rgba(16, 185, 129, 0.28);
+            border: 1px solid #6ee7b7;
         }
 
         .apple-status-pill.is-closed {
-            background: rgba(239, 68, 68, 0.1);
+            background-color: #fee2e2;
             color: #b91c1c;
-            border-color: rgba(239, 68, 68, 0.25);
+            border-color: #fca5a5;
         }
 
         .apple-status-dot {
             width: 8px;
             height: 8px;
             border-radius: 50%;
-            background: #10b981;
-            box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.2);
+            background-color: #10b981;
         }
 
         .apple-status-pill.is-closed .apple-status-dot {
-            background: #ef4444;
-            box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.18);
+            background-color: #ef4444;
         }
 
         .apple-hours-timeline {
@@ -1309,8 +1700,8 @@
             grid-template-columns: 1fr auto 1fr;
             align-items: center;
             gap: 12px;
-            background: rgba(241, 245, 249, 0.72);
-            border: 1px solid rgba(15, 23, 42, 0.06);
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
             border-radius: 20px;
             padding: 14px 16px;
         }
@@ -1334,15 +1725,15 @@
         .apple-time-value {
             font-size: 16px;
             font-weight: 900;
-            color: var(--header-bg);
+            color: #0b3f3b;
             letter-spacing: -0.2px;
         }
 
         .apple-time-divider {
             width: 34px;
-            height: 2px;
+            height: 3px;
             border-radius: 99px;
-            background: linear-gradient(90deg, var(--primary-solid), var(--apple-gold));
+            background-color: #eab308;
         }
 
         .apple-actions-stack {
@@ -1364,14 +1755,10 @@
             text-decoration: none;
             font-size: 14px;
             font-weight: 800;
-            color: var(--header-deep);
-            background: linear-gradient(145deg, rgba(255, 255, 255, 0.92), rgba(244, 247, 246, 0.76));
-            backdrop-filter: blur(20px) saturate(165%);
-            -webkit-backdrop-filter: blur(20px) saturate(165%);
-            border: 1px solid rgba(11, 63, 59, 0.14);
-            box-shadow:
-                0 10px 24px rgba(15, 23, 42, 0.05),
-                inset 0 1px 1px rgba(255, 255, 255, 0.96);
+            color: #052623;
+            background-color: #f8fafc;
+            border: 1.5px solid #cbd5e1;
+            box-shadow: 0 6px 16px rgba(15, 23, 42, 0.05);
             transition:
                 transform 0.36s var(--ease-apple),
                 box-shadow 0.36s var(--ease-apple),
@@ -1381,9 +1768,9 @@
 
         .apple-action-btn:hover {
             transform: translateY(-3px) scale(1.012);
-            border-color: rgba(212, 175, 55, 0.55);
-            color: var(--primary-solid);
-            box-shadow: 0 16px 32px rgba(11, 63, 59, 0.11);
+            border-color: #0f766e;
+            color: #0f766e;
+            background-color: #ffffff;
         }
 
         .apple-action-left {
@@ -1396,8 +1783,8 @@
             width: 36px;
             height: 36px;
             border-radius: 12px;
-            background: rgba(15, 118, 110, 0.1);
-            color: var(--primary-solid);
+            background-color: #ccfbf1;
+            color: #0f766e;
             display: inline-flex;
             align-items: center;
             justify-content: center;
@@ -1415,20 +1802,18 @@
         .apple-action-chevron {
             font-size: 15px;
             font-weight: 900;
-            color: #94a3b8;
+            color: #64748b;
         }
 
         /* ========================================================
-           السلة الجانبية
+           السلة الجانبية — لون سادة
            ======================================================== */
         .cart-overlay {
             position: fixed;
             inset: 0;
             width: 100vw;
             height: 100dvh;
-            background: rgba(2, 6, 23, 0.58);
-            backdrop-filter: blur(8px);
-            -webkit-backdrop-filter: blur(8px);
+            background-color: rgba(2, 6, 23, 0.65);
             z-index: 9992;
             opacity: 0;
             pointer-events: none;
@@ -1452,11 +1837,9 @@
             padding-bottom: var(--safe-bottom);
             padding-left: var(--safe-left);
             padding-right: var(--safe-right);
-            background: rgba(255, 255, 255, 0.96);
-            backdrop-filter: blur(24px) saturate(175%);
-            -webkit-backdrop-filter: blur(24px) saturate(175%);
+            background-color: #ffffff;
             z-index: 9996;
-            box-shadow: 16px 0 48px rgba(2, 6, 23, 0.26);
+            box-shadow: 16px 0 44px rgba(2, 6, 23, 0.25);
             display: flex;
             flex-direction: column;
             transform: translateX(-102%);
@@ -1475,14 +1858,14 @@
             justify-content: space-between;
             padding: 16px 20px;
             border-bottom: 1px solid #e2e8f0;
-            background: rgba(248, 250, 252, 0.9);
+            background-color: #f8fafc;
             flex-shrink: 0;
         }
 
         .cart-top-header h3 {
             font-size: 18px;
             font-weight: 900;
-            color: var(--header-bg);
+            color: #0b3f3b;
         }
 
         .cart-close-premium-btn {
@@ -1490,8 +1873,8 @@
             height: 38px;
             border-radius: 12px;
             border: 1px solid #cbd5e1;
-            background: #ffffff;
-            color: var(--navy-blue);
+            background-color: #ffffff;
+            color: #0f172a;
             font-size: 16px;
             font-weight: 800;
             cursor: pointer;
@@ -1503,7 +1886,7 @@
 
         .cart-close-premium-btn:active {
             transform: scale(0.92);
-            background: #fee2e2;
+            background-color: #fee2e2;
         }
 
         .cart-scroll-area {
@@ -1527,7 +1910,7 @@
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            background: #f1f5f9;
+            background-color: #f1f5f9;
             padding: 4px 10px;
             border-radius: 999px;
         }
@@ -1537,8 +1920,8 @@
             height: 28px;
             border-radius: 50%;
             border: none;
-            background: #ffffff;
-            color: var(--primary-solid);
+            background-color: #ffffff;
+            color: #0f766e;
             font-size: 16px;
             font-weight: 900;
             cursor: pointer;
@@ -1551,7 +1934,7 @@
 
         .cart-qty-btn:active {
             transform: scale(0.9);
-            background: var(--primary-solid);
+            background-color: #0f766e;
             color: #ffffff;
         }
 
@@ -1563,14 +1946,14 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            color: var(--luxury-black);
-            background: rgba(248, 250, 252, 0.92);
+            color: #020617;
+            background-color: #f8fafc;
             flex-shrink: 0;
         }
 
         .cart-actions-footer {
             padding: 14px 20px calc(18px + var(--safe-bottom));
-            background: rgba(255, 255, 255, 0.96);
+            background-color: #ffffff;
             display: flex;
             flex-direction: column;
             gap: 10px;
@@ -1596,8 +1979,8 @@
             height: 32px;
             border-radius: 10px;
             overflow: hidden;
-            box-shadow: 0 10px 22px rgba(15, 23, 42, 0.2), 0 0 0 1.5px rgba(212, 175, 55, 0.6);
-            background: #ffffff;
+            box-shadow: 0 10px 22px rgba(15, 23, 42, 0.2), 0 0 0 2px #eab308;
+            background-color: #ffffff;
             pointer-events: none;
             transform-origin: center center;
             will-change: transform, opacity, border-radius;
@@ -1616,16 +1999,14 @@
             top: calc(var(--safe-top) + 84px);
             left: 50%;
             transform: translate(-50%, -18px) scale(0.92);
-            background: linear-gradient(135deg, rgba(11, 63, 59, 0.94), rgba(5, 38, 35, 0.96));
-            backdrop-filter: blur(22px) saturate(180%);
-            -webkit-backdrop-filter: blur(22px) saturate(180%);
-            color: var(--apple-gold-soft);
-            border: 1px solid rgba(212, 175, 55, 0.45);
+            background-color: #0b3f3b;
+            color: #fef08a;
+            border: 1.5px solid #eab308;
             border-radius: 999px;
             padding: 9px 18px;
             font-size: 13px;
             font-weight: 800;
-            box-shadow: 0 14px 32px rgba(2, 6, 23, 0.25);
+            box-shadow: 0 14px 28px rgba(2, 6, 23, 0.25);
             z-index: 10060;
             opacity: 0;
             pointer-events: none;
@@ -1644,7 +2025,7 @@
         }
 
         /* ========================================================
-           الاستجابة للشاشات المتنوعة
+           الاستجابة للشاشات المتنوعة والهواتف
            ======================================================== */
         @media (max-width: 1024px) {
             .products-showcase {
@@ -1659,18 +2040,48 @@
         @media (max-width: 768px) {
             .brand-logo .main-title { font-size: 19px; }
             #main-basket-btn { padding: 8px 12px; font-size: 13px; }
+            .top-categories-marquee-bar { padding: 10px 0; }
+            .top-cat-slider-nav { width: 32px; height: 32px; font-size: 14px; }
+            .top-cat-slide-chip { padding: 5px 12px 5px 6px; font-size: 12px; }
+            .top-cat-slide-chip img { width: 24px; height: 24px; }
             #tanqar-core-floating-dock { bottom: calc(12px + var(--safe-bottom)); padding: 6px 8px; gap: 5px; }
             .core-dock-pill { padding: 6px 12px; font-size: 11.5px; }
-            .magic-slider-wrapper { height: 310px; }
-            #magic-text-container { padding: 20px 18px; }
-            #slider-main-title { font-size: 22px; }
+            .magic-slider-wrapper { height: 410px; }
+            #magic-text-container { padding: 18px 16px; border-radius: 22px; }
+            .slider-offer-layout { gap: 14px; }
+            .slider-product-thumb-box { width: 92px; height: 92px; border-radius: 18px; padding: 7px; }
+            #slider-main-title { font-size: 20px; }
             #slider-sub-title { font-size: 13px; }
+            .slider-price-chip { font-size: 13.5px; padding: 6px 12px; }
+            .slider-cta-btn { font-size: 12.5px; padding: 7px 14px; }
+            .slider-go-category-btn { font-size: 12px; padding: 7px 13px; }
             #quick-categories-anchor.tanqar-liquid-dock { margin: 18px auto 26px; padding: 14px 12px 16px; border-radius: 26px; }
             .tanqar-liquid-title { font-size: 18px; }
             .liquid-cat-card { flex: 0 0 118px; border-radius: 30px 20px 30px 20px; padding: 14px 10px 13px; }
             .liquid-cat-orb { width: 60px; height: 60px; border-radius: 22px 15px 22px 15px; }
             .liquid-cat-orb img { border-radius: 19px 12px 19px 12px; }
             .liquid-cat-name { font-size: 12px; }
+
+            /* بانر الفئات على الهواتف: ممتد على كامل عرض الشاشة وارتفاع مريح */
+            .category-hero-banner {
+                width: calc(100% + 36px);
+                margin-right: -18px;
+                margin-left: -18px;
+                border-radius: 0;
+                min-height: 245px;
+                border-left: none;
+                border-right: none;
+            }
+            .category-hero-inner {
+                padding: 24px 20px;
+            }
+            .category-hero-title {
+                font-size: 23px;
+            }
+            .category-hero-desc {
+                font-size: 13.5px;
+            }
+
             .products-showcase { grid-template-columns: repeat(2, 1fr); gap: 12px; }
             .bakery-hero-card { flex-direction: column; text-align: center; }
             .bakery-hero-content { padding: 24px 18px; }
@@ -1714,6 +2125,44 @@
 
     <div class="header-spacer"></div>
 
+    <!-- سلايدر الفئات العلوي الفخم والانسيابي -->
+    <div id="top-categories-slider-bar" class="top-categories-marquee-bar" role="navigation" aria-label="سلايدر الفئات السريع">
+        <div class="top-categories-marquee-inner">
+            <button type="button" class="top-cat-slider-nav" aria-label="تمرير الفئات لليمين" onclick="scrollTopCategoriesTrack(1)">›</button>
+            <div id="top-categories-track" class="top-categories-track">
+                <button type="button" class="top-cat-slide-chip is-active" data-top-cat="cold-drinks-anchor" onclick="goToCategoryFromTopSlider('cold-drinks-anchor', 'cold_drinks')">
+                    <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=120&auto=format&fit=crop&q=60" alt="المشروبات الباردة" onerror="handleImgError(this)">
+                    <span>المشروبات الباردة</span>
+                </button>
+                <button type="button" class="top-cat-slide-chip" data-top-cat="dairy-anchor" onclick="goToCategoryFromTopSlider('dairy-anchor', 'dairy')">
+                    <img src="https://media.istockphoto.com/id/1031348326/photo/fresh-dairy-products.jpg?s=2048x2048&w=is&k=20&c=ndFC_KdrczKeopimbfCFafBPwszDTVIWILqc777YsxU=" alt="الألبان والأجبان" onerror="handleImgError(this)">
+                    <span>الألبان والأجبان</span>
+                </button>
+                <button type="button" class="top-cat-slide-chip" data-top-cat="bakery-anchor" onclick="goToCategoryFromTopSlider('bakery-anchor', 'bakery')">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=120&auto=format&fit=crop&q=60" alt="المخبوزات" onerror="handleImgError(this)">
+                    <span>المخبوزات والحلويات</span>
+                </button>
+                <button type="button" class="top-cat-slide-chip" data-top-cat="grocery-anchor" onclick="goToCategoryFromTopSlider('grocery-anchor', 'grocery')">
+                    <img src="https://media.istockphoto.com/id/1284074785/photo/non-perishable-foods-coming-out-a-paper-bag-copy-space.jpg?s=2048x2048&w=is&k=20&c=oNRuym5KMRrfiHfNVoXVFbXN0CeY-XFYSOT0SaKeePY=" alt="مواد التموين" onerror="handleImgError(this)">
+                    <span>مواد التموين</span>
+                </button>
+                <button type="button" class="top-cat-slide-chip" data-top-cat="sweets-anchor" onclick="goToCategoryFromTopSlider('sweets-anchor', 'sweets')">
+                    <img src="https://media.istockphoto.com/id/639434416/photo/bar-of-dark-chocolate-close-up-and-variety-of-candy.jpg?s=2048x2048&w=is&k=20&c=aBKWFKjDpMFHDSLzr_A0zlaILSjG-Xgaty-s8qWmMNY=" alt="حلويات ومسليات" onerror="handleImgError(this)">
+                    <span>حلويات ومسليات</span>
+                </button>
+                <button type="button" class="top-cat-slide-chip" data-top-cat="kids-anchor" onclick="goToCategoryFromTopSlider('kids-anchor', 'kids')">
+                    <img src="https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=120&auto=format&fit=crop&q=60" alt="قسم الأطفال" onerror="handleImgError(this)">
+                    <span>قسم الأطفال</span>
+                </button>
+                <button type="button" class="top-cat-slide-chip" data-top-cat="homecare-anchor" onclick="goToCategoryFromTopSlider('homecare-anchor', 'homecare')">
+                    <img src="https://media.istockphoto.com/id/1434398256/photo/basket-full-of-cleaning-products-and-tools-on-kitchen-counter.jpg?s=2048x2048&w=is&k=20&c=TUPR8DI9ukdCMFqzDuhjZf5j33_JjalmJwXz7YYyyoA=" alt="العناية والمنظفات" onerror="handleImgError(this)">
+                    <span>العناية والمنظفات</span>
+                </button>
+            </div>
+            <button type="button" class="top-cat-slider-nav" aria-label="تمرير الفئات لليسار" onclick="scrollTopCategoriesTrack(-1)">‹</button>
+        </div>
+    </div>
+
     <!-- القائمة العائمة الفخمة للفئات الأساسية (iPhone 18 Pro Max Style) -->
     <nav id="tanqar-core-floating-dock" aria-label="تنقل سريع بين الفئات الأساسية">
         <button type="button" class="core-dock-pill is-active" data-dock-target="cold-drinks-anchor" onclick="jumpToCoreCategory('cold-drinks-anchor')">المشروبات الباردة</button>
@@ -1721,6 +2170,7 @@
         <button type="button" class="core-dock-pill" data-dock-target="bakery-anchor" onclick="jumpToCoreCategory('bakery-anchor')">المخبوزات والحلويات</button>
         <button type="button" class="core-dock-pill" data-dock-target="grocery-anchor" onclick="jumpToCoreCategory('grocery-anchor')">مواد التموين</button>
         <button type="button" class="core-dock-pill" data-dock-target="sweets-anchor" onclick="jumpToCoreCategory('sweets-anchor')">حلويات ومسليات</button>
+        <button type="button" class="core-dock-pill" data-dock-target="kids-anchor" onclick="jumpToCoreCategory('kids-anchor')">قسم الأطفال</button>
         <button type="button" class="core-dock-pill" data-dock-target="homecare-anchor" onclick="jumpToCoreCategory('homecare-anchor')">العناية والمنظفات</button>
     </nav>
 
@@ -1797,6 +2247,12 @@
                 </button>
             </li>
             <li>
+                <button type="button" class="side-menu-btn" onclick="focusAndFilterAnchor('kids-anchor', 'kids')">
+                    <span>قسم الأطفال</span>
+                    <span class="side-menu-arrow">←</span>
+                </button>
+            </li>
+            <li>
                 <button type="button" class="side-menu-btn" onclick="focusAndFilterAnchor('homecare-anchor', 'homecare')">
                     <span>العناية والمنظفات</span>
                     <span class="side-menu-arrow">←</span>
@@ -1827,9 +2283,9 @@
         </div>
     </aside>
 
-    <!-- السلايدر الرئيسي -->
+    <!-- السلايدر الرئيسي الذكي للعروض والمنتجات المهمة والمتوفرة -->
     <div id="promo-slider-anchor"></div>
-    <section class="magic-slider-wrapper">
+    <section class="magic-slider-wrapper" aria-label="عروض دكانة طنقر الذكية">
         <img id="main-dynamic-slide"
              src="https://images.unsplash.com/photo-1601598851547-4302969d0614?q=80&w=1200&auto=format&fit=crop"
              alt="دكانة طنقر اللقية">
@@ -1837,11 +2293,26 @@
 
         <div class="slider-content-layer">
             <div id="magic-text-container">
-                <h2 id="slider-main-title">جودة مختارة بعناية</h2>
-                <div id="magic-line"></div>
-                <p id="slider-sub-title">شغفنا هو تقديم الأفضل، لأسلوب حياة صحي ومتميز</p>
+                <div id="slider-badge-pill" class="slider-smart-pill">عروض دكانة طنقر المختارة</div>
+                <div id="slider-offer-layout" class="slider-offer-layout is-general-slide">
+                    <div id="slider-product-thumb-box" class="slider-product-thumb-box" style="display: none;">
+                        <img id="slider-product-thumb" src="" alt="" onerror="handleImgError(this)">
+                    </div>
+                    <div class="slider-offer-details">
+                        <h2 id="slider-main-title">جودة مختارة بعناية</h2>
+                        <div id="magic-line"></div>
+                        <p id="slider-sub-title">شغفنا هو تقديم الأفضل، لأسلوب حياة صحي ومتميز</p>
+                        <div id="slider-offer-actions" class="slider-offer-actions" style="display: none;">
+                            <span id="slider-price-chip" class="slider-price-chip"></span>
+                            <button type="button" id="slider-quick-add-btn" class="slider-cta-btn">أضف للسلة +</button>
+                            <button type="button" id="slider-go-category-btn" class="slider-go-category-btn">الذهاب للقسم ومتابعة التسوق ←</button>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
+
+        <div id="slider-dots-bar" class="slider-dots-bar" aria-label="مؤشر الشرائح"></div>
     </section>
 
     <!-- البحث السريع -->
@@ -1907,6 +2378,13 @@
                     <span class="liquid-cat-name">الحلويات</span>
                 </div>
 
+                <div class="liquid-cat-card liq-kids" onclick="smoothScrollTo('kids-anchor')">
+                    <div class="liquid-cat-orb">
+                        <img src="https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=300&auto=format&fit=crop&q=60" alt="قسم الأطفال" onerror="handleImgError(this)">
+                    </div>
+                    <span class="liquid-cat-name">قسم الأطفال</span>
+                </div>
+
                 <div class="liquid-cat-card liq-homecare" onclick="smoothScrollTo('homecare-anchor')">
                     <div class="liquid-cat-orb">
                          <img src="https://media.istockphoto.com/id/1434398256/photo/basket-full-of-cleaning-products-and-tools-on-kitchen-counter.jpg?s=2048x2048&w=is&k=20&c=TUPR8DI9ukdCMFqzDuhjZf5j33_JjalmJwXz7YYyyoA=" alt="المنظفات" onerror="handleImgError(this)">
@@ -1926,10 +2404,21 @@
             <div class="bakery-hero-image"></div>
         </div>
 
-        <!-- أقسام المنتجات الأساسية -->
+        <!-- أقسام المنتجات الأساسية مع بانرات خلفية ممتدة توضح محتوى كل فئة -->
         <div id="core-categories-zone">
             <section id="cold-drinks-anchor" class="core-category-section" data-cat-key="cold_drinks">
-                <h3 class="title-decorated">المشروبات الباردة</h3>
+                <div class="category-hero-banner" style="background-image: url('https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=1200&auto=format&fit=crop&q=80');">
+                    <div class="category-hero-inner">
+                        <span class="category-hero-tag">انتعاش بارد على مدار الساعة</span>
+                        <h3 class="category-hero-title">المشروبات الباردة</h3>
+                        <p class="category-hero-desc">تشكيلة واسعة من العصائر الطبيعية، مشروبات الفواكه المنعشة، المشروبات الغازية، المياه المعدنية ومشروبات الطاقة المبردة.</p>
+                        <div class="category-hero-pills">
+                            <span class="category-hero-pill">عصائر طبيعية</span>
+                            <span class="category-hero-pill">مشروبات غازية</span>
+                            <span class="category-hero-pill">مشروبات طاقة وصودا</span>
+                        </div>
+                    </div>
+                </div>
                 <div class="subcategory-filters">
                     <button type="button" class="filter-btn active" onclick="filterCategoryProducts(this, 'cold_drinks', 'all')">الكل</button>
                     <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'cold_drinks', 'juices')">عصائر ومشروبات فواكه</button>
@@ -1939,7 +2428,18 @@
             </section>
 
             <section id="dairy-anchor" class="core-category-section" data-cat-key="dairy">
-                <h3 class="title-decorated">الألبان والأجبان</h3>
+                <div class="category-hero-banner" style="background-image: url('https://images.unsplash.com/photo-1628088062854-d1870b4553da?w=1200&auto=format&fit=crop&q=80');">
+                    <div class="category-hero-inner">
+                        <span class="category-hero-tag">منتجات طازجة يوميًا</span>
+                        <h3 class="category-hero-title">الألبان والأجبان</h3>
+                        <p class="category-hero-desc">يحتوي هذا القسم على الحليب الطازج، الأجبان البيضاء والصفراء، الكوتج، اللبنة، الشمينت، الزبادي ومشروبات الحليب.</p>
+                        <div class="category-hero-pills">
+                            <span class="category-hero-pill">أجبان بيضاء وكوتج</span>
+                            <span class="category-hero-pill">أجبان صفراء وقشقوان</span>
+                            <span class="category-hero-pill">حليب ويوغورت</span>
+                        </div>
+                    </div>
+                </div>
                 <div class="subcategory-filters">
                     <button type="button" class="filter-btn active" onclick="filterCategoryProducts(this, 'dairy', 'all')">الكل</button>
                     <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'dairy', 'white_cheese')">أجبان وألبان</button>
@@ -1950,12 +2450,34 @@
             </section>
 
             <section id="bakery-anchor" class="core-category-section" data-cat-key="bakery">
-                <h3 class="title-decorated">المخبوزات والحلويات اليومية</h3>
+                <div class="category-hero-banner" style="background-image: url('https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1200&auto=format&fit=crop&q=80');">
+                    <div class="category-hero-inner">
+                        <span class="category-hero-tag">مخبوزات طازجة من الفرن</span>
+                        <h3 class="category-hero-title">المخبوزات والحلويات اليومية</h3>
+                        <p class="category-hero-desc">يضم خبز القمح الكامل، الصمون الطري للسندوتشات، الكرواسون الفرنسي الهش وكعك السمسم البلدي الطازج.</p>
+                        <div class="category-hero-pills">
+                            <span class="category-hero-pill">خبز يومي طازج</span>
+                            <span class="category-hero-pill">كرواسون ومعجنات</span>
+                            <span class="category-hero-pill">كعك بالسمسم</span>
+                        </div>
+                    </div>
+                </div>
                 <div class="products-showcase" id="container-bakery"></div>
             </section>
 
             <section id="grocery-anchor" class="core-category-section" data-cat-key="grocery">
-                <h3 class="title-decorated">مواد التموين</h3>
+                <div class="category-hero-banner" style="background-image: url('https://images.unsplash.com/photo-1542838132-92c53300491e?w=1200&auto=format&fit=crop&q=80');">
+                    <div class="category-hero-inner">
+                        <span class="category-hero-tag">أساسيات كل بيت</span>
+                        <h3 class="category-hero-title">مواد التموين</h3>
+                        <p class="category-hero-desc">كل ما يحتاجه مطبخك من الأرز الفاخر، البقوليات والعدس، المكرونة، زيوت الطهي، المعلبات، السكر والقهوة العربية.</p>
+                        <div class="category-hero-pills">
+                            <span class="category-hero-pill">الحبوب والنشويات</span>
+                            <span class="category-hero-pill">المعلبات والصلصات</span>
+                            <span class="category-hero-pill">الزيوت والقهوة</span>
+                        </div>
+                    </div>
+                </div>
                 <div class="subcategory-filters">
                     <button type="button" class="filter-btn active" onclick="filterCategoryProducts(this, 'grocery', 'all')">الكل</button>
                     <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'grocery', 'rice_beans')">الحبوب والنشويات</button>
@@ -1967,7 +2489,18 @@
             </section>
 
             <section id="sweets-anchor" class="core-category-section" data-cat-key="sweets">
-                <h3 class="title-decorated">حلويات ومسليات</h3>
+                <div class="category-hero-banner" style="background-image: url('https://images.unsplash.com/photo-1548814971-12502693faaf?w=1200&auto=format&fit=crop&q=80');">
+                    <div class="category-hero-inner">
+                        <span class="category-hero-tag">متعة الضيافة والتسلية</span>
+                        <h3 class="category-hero-title">حلويات ومسليات</h3>
+                        <p class="category-hero-desc">تشكيلة غنية من الشوكولاتة الفاخرة، البقلاوة العربية، البسكويت المقرمش ورقائق الشيبس والمقرمشات المتنوعة.</p>
+                        <div class="category-hero-pills">
+                            <span class="category-hero-pill">شيبس ومقرمشات</span>
+                            <span class="category-hero-pill">شوكولاتة وحلويات</span>
+                            <span class="category-hero-pill">بسكويت وضيافة</span>
+                        </div>
+                    </div>
+                </div>
                 <div class="subcategory-filters">
                     <button type="button" class="filter-btn active" onclick="filterCategoryProducts(this, 'sweets', 'all')">الكل</button>
                     <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'sweets', 'chips')">شيبس ومقرمشات</button>
@@ -1977,8 +2510,44 @@
                 <div class="products-showcase" id="container-sweets"></div>
             </section>
 
+            <!-- قسم الأطفال الجديد وفلاتره -->
+            <section id="kids-anchor" class="core-category-section" data-cat-key="kids">
+                <div class="category-hero-banner" style="background-image: url('https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=1200&auto=format&fit=crop&q=80');">
+                    <div class="category-hero-inner">
+                        <span class="category-hero-tag">رعاية متكاملة لصغاركم</span>
+                        <h3 class="category-hero-title">قسم الأطفال</h3>
+                        <p class="category-hero-desc">يحتوي قسم الأطفال على حليب الرضع والسيريلاك، الحفاضات والمناديل المبللة، مستلزمات الاستحمام والعناية بالبشرة، بالإضافة إلى سناكات وألعاب الأطفال.</p>
+                        <div class="category-hero-pills">
+                            <span class="category-hero-pill">حليب وطعام الأطفال</span>
+                            <span class="category-hero-pill">حفاضات ومناديل</span>
+                            <span class="category-hero-pill">العناية بالطفل</span>
+                            <span class="category-hero-pill">سناكات وألعاب</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="subcategory-filters">
+                    <button type="button" class="filter-btn active" onclick="filterCategoryProducts(this, 'kids', 'all')">الكل</button>
+                    <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'kids', 'baby_food')">حليب وطعام الأطفال</button>
+                    <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'kids', 'diapers')">حفاضات ومناديل</button>
+                    <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'kids', 'baby_care')">العناية بالطفل</button>
+                    <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'kids', 'kids_snacks')">سناكات وألعاب</button>
+                </div>
+                <div class="products-showcase" id="container-kids"></div>
+            </section>
+
             <section id="homecare-anchor" class="core-category-section" data-cat-key="homecare">
-                <h3 class="title-decorated">العناية بالمنزل والمنظفات</h3>
+                <div class="category-hero-banner" style="background-image: url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=1200&auto=format&fit=crop&q=80');">
+                    <div class="category-hero-inner">
+                        <span class="category-hero-tag">نظافة وانتعاش يدوم</span>
+                        <h3 class="category-hero-title">العناية بالمنزل والمنظفات</h3>
+                        <p class="category-hero-desc">يحتوي على مساحيق وسوائل الغسيل، سوائل الجلي، المطهرات ومعطرات الأرضيات والأسطح، والمنتجات الورقية والمناديل.</p>
+                        <div class="category-hero-pills">
+                            <span class="category-hero-pill">العناية بالملابس</span>
+                            <span class="category-hero-pill">المطهرات والمنظفات</span>
+                            <span class="category-hero-pill">المنتجات الورقية</span>
+                        </div>
+                    </div>
+                </div>
                 <div class="subcategory-filters">
                     <button type="button" class="filter-btn active" onclick="filterCategoryProducts(this, 'homecare', 'all')">الكل</button>
                     <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'homecare', 'laundry')">العناية بالملابس</button>
@@ -2060,7 +2629,7 @@
         </section>
     </main>
 
-    <footer style="background: var(--luxury-black); color: #94a3b8; text-align: center; padding: 32px 20px calc(76px + var(--safe-bottom)); font-weight: 700; font-size: 14px;">
+    <footer style="background-color: #020617; color: #94a3b8; text-align: center; padding: 32px 20px calc(76px + var(--safe-bottom)); font-weight: 700; font-size: 14px;">
         © 2026 دكانة طنقر • اللقية. تجربة تسوق سلسة ومريحة.
     </footer>
 
@@ -2096,97 +2665,110 @@
             }
         }
 
+        // ========================================================
+        // قاعدة بيانات المنتجات مع ميزة التوفر (available: true/false)
+        // والعروض الذكية (featured: true, offerLabel, oldPrice)
+        // ========================================================
         const storeProductsDatabase = {
              cold_drinks: [
-                 { id: 183, name: "كوكولا ", price: 7.00, sub: "juices", img: "https://github.com/EASEN45/super-market-tanger/blob/main/w77.jpg?raw=true" },
-                 { id: 184, name: "مشروب منعش", price: 7.00, sub: "juices", img: "https://github.com/EASEN45/super-market-tanger/blob/main/w78.png?raw=true" },
-                 { id: 185, name: "عصير فواكه", price: 7.00, sub: "juices", img: "https://github.com/EASEN45/super-market-tanger/blob/main/w79.png?raw=true" },
-                 { id: 186, name: "فانتة برتقال", price: 7.00, sub: "soda", img: "https://github.com/EASEN45/super-market-tanger/blob/main/w79.png?raw=true" },
-                 { id: 187, name: "سبرايت ليمون", price: 7.00, sub: "soda", img: "images/w81.jpg" },
-                 { id: 188, name: "شويبس مشروب فواكة استوائية", price: 7.00, sub: "juices", img: "images/w82.jpg" },
-                 { id: 189, name: "شويبس مشروب التفاح", price: 7.00, sub: "juices", img: "images/w83.jpg" },
-                 { id: 194, name: "مشروب شويبس عنب", price: 7.00, sub: "juices", img: "images/w84.webp" },
-                 { id: 175, name: "عصير بارد", price: 7.00, sub: "juices", img: "images/w70.png" },
-                 { id: 176, name: "مشروب الطاقة", price: 7.00, sub: "soda", img: "images/w71.jpg" },
-                 { id: 177, name: "مشروب حمضيات", price: 7.00, sub: "soda", img: "images/w72.webp" },
-                 { id: 178, name: "ماء صودا", price: 7.00, sub: "soda", img: "images/w73.jpg" },
-                 { id: 180, name: "عصير طبيعي", price: 7.00, sub: "juices", img: "images/w74.jpg" },
-                 { id: 181, name: "مشروب غازي", price: 7.00, sub: "soda", img: "images/w75.jpg" },
-                 { id: 182, name: "عصير مكس", price: 7.00, sub: "juices", img: "images/w76.png" }
+                 { id: 183, name: "كوكولا ", price: 7.00, sub: "juices", img: "./images/w77.jpg", available: true, featured: true, offerLabel: "الأكثر طلبًا • مشروبات باردة", bannerImg: "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=1200&auto=format&fit=crop&q=80" },
+                 { id: 184, name: "مشروب منعش", price: 7.00, sub: "juices", img: "./images/w78.png", available: true },
+                 { id: 185, name: "عصير فواكه", price: 7.00, sub: "juices", img: "./images/w82.png", available: true },
+                 { id: 187, name: "سبرايت ليمون", price: 7.00, sub: "soda", img: "./images/w81.png", available: true },
+                 { id: 188, name: "شويبس مشروب فواكة استوائية", price: 7.00, sub: "juices", img: "./images/w82.png", available: true },
+                 { id: 189, name: "شويبس مشروب التفاح", price: 7.00, sub: "juices", img: "./images/w83.png", available: true },
+                 { id: 194, name: "مشروب شويبس عنب", price: 7.00, sub: "juices", img: "./images/w84.webp", available: true },
+                 { id: 175, name: "عصير بارد", price: 7.00, sub: "juices", img: "./images/w70.png", available: true },
+                 { id: 176, name: "مشروب الطاقة", price: 7.00, sub: "soda", img: "./images/w71.jpg", available: true },
+                 { id: 177, name: "مشروب حمضيات", price: 7.00, sub: "soda", img: "./images/w72.webp", available: true },
+                 { id: 178, name: "ماء صودا", price: 7.00, sub: "soda", img: "./images/w73.jpg", available: true },
+                 { id: 180, name: "عصير طبيعي", price: 7.00, sub: "juices", img: "./images/w74.jpg", available: true },
+                 { id: 181, name: "مشروب غازي", price: 7.00, sub: "soda", img: "./images/w75.jpg", available: true },
+                 { id: 182, name: "عصير مكس", price: 7.00, sub: "juices", img: "images/w76.png", available: true }
              ],
             dairy: [
-                { id: 101, name: "جبنة بيضاء بنسبة 9% دهون ", price: 7.00, sub: "white_cheese", img: "https://noyhasade.b-cdn.net/wp-content/uploads/2026/03/7290000047942_600.jpg" },
-                { id: 102, name: "حليب مدعم بنسبة 3% دهون", price: 9.00, sub: "yogurt", img: "https://noyhasade.b-cdn.net/wp-content/uploads/2020/09/7290107932080-600-fix.jpg" },
-                { id: 103, name: "جبنة صفراء شرائح فاخرة", price: 14.00, sub: "yellow_cheese", img: "https://images.unsplash.com/photo-1624806992066-5ffcf7ca186b?w=400" },
-                { id: 104, name: "جبنة قشقوان قالب ممتاز", price: 19.00, sub: "yellow_cheese", img: "https://images.unsplash.com/photo-1608686207856-001b95cf60ca?w=400" },
-                { id: 105, name: "حليب طازج كامل الدسم 1 لتر", price: 6.50, sub: "yogurt", img: "https://images.unsplash.com/photo-1563636619-e9143da7973b?w=400" },
-                { id: 106, name: "لبن شمينت غني بالدسم", price: 3.50, sub: "yogurt", img: "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400" },
-                { id: 107, name: "تيسع خوز مع حبه/קוטג", price: 7.00, sub: "white_cheese", img: "images/w1.jpg" },
-                { id: 108, name: "كوتج زتون/ קוטג זית", price: 7.00, sub: "white_cheese", img: "images/w2.WEBP‬‬" },
-                { id: 109, name: "קוטג / كوتج", price: 7.00, sub: "white_cheese", img: "images/w3.webp" },
-                { id: 110, name: "لبنه %5 / גבינה לבנה", price: 7.00, sub: "white_cheese", img: "images/w4.png" },
-                { id: 111, name: "קרם גבינת שמנת /شمينة طبيعية", price: 7.00, sub: "white_cheese", img: "images/w5.webp" },
-                { id: 112, name: "גבינה מותכת / جبنة العزابي", price: 4.00, sub: "white_cheese", img: "images/w6.jpg" },
-                { id: 113, name: "גבינה זיתים ירוקים / جبنة 200גרם ", price: 8.00, sub: "white_cheese", img: "images/w7.webp" },
-                { id: 114, name: "גבינה לבנה / جبنة بيضاء تيسع خوز بدون حبه", price: 7.00, sub: "white_cheese", img: "images/w8.webp" },
-                { id: 115, name: "גבנת שמנת / شمينت جبنه طبيعية دسم%25", price: 7.00, sub: "white_cheese", img: "images/w9.jpg" },
-                { id: 116, name: "جبنه / SKY Cheese", price: 7.00, sub: "white_cheese", img: "images/w10.webp" },
-                { id: 117, name: "شمينت عاديه%15دسم", price: 3.00, sub: "white_cheese", img: "images/w12.jpg" },
-                { id: 118, name: "كريمة كعك %32 دسم / שמנת מתוקה 250מ'ל", price: 5.00, sub: "white_cheese", img: "images/w13.jpg" },
-                { id: 119, name: "كريمة للطبخ %15 دسم / שמנת מתוקה 250מ'ל", price: 5.00, sub: "white_cheese", img: "images/w14.jpg" },
-                { id: 120, name: "شمينت %27 دسم", price: 5.00, sub: "white_cheese", img: "images/w15.jpg" },
-                { id: 121, name: "אשל תנובה לבן %4.5 שומן", price: 4.00, sub: "white_cheese", img: "images/w16.jpg" },
-                { id: 122, name: "حليب شتراوس 2لتر/ חלב מועשר 2לטר", price: 7.00, sub: "yogurt", img: "images/w17.png" },
-                { id: 123, name: "حليب شتراوس 1 لتر 1%دسم / חלב מועשר 1 לטר %1 שומן ", price: 7.00, sub: "yogurt", img: "images/w18.webp" },
-                { id: 124, name: "حليب شتراوس 1 لتر 3%دسم / חלב מועשר 1 לטר 3% שומן ", price: 7.00, sub: "yogurt", img: "images/w19.png" },
-                { id: 125, name: "נטול לקטוז חלב %2שומן 1לטר", price: 7.00, sub: "yogurt", img: "images/w20.jpg" },
-                { id: 126, name: "חלב טרה 2% שומן حليب ", price: 7.00, sub: "yogurt", img: "images/w21.webp" },
-                { id: 127, name: "حليب %4 دسم", price: 7.00, sub: "yogurt", img: "images/w22.jpg" },
-                { id: 128, name: "حليب طازا %3 دسم", price: 7.00, sub: "yogurt", img: "images/w23.jpg" },
-                { id: 129, name: "شوكه 1 لتر /שוקו ", price: 10.00, sub: "yogurt", img: "images/w24.png" },
-                { id: 130, name: "שוקו /شوكه صغيره", price: 5.00, sub: "yogurt", img: "images/w25.jpg" },
-                { id: 131, name: "شوكو صغيره%1.5 دسم", price: 3.00, sub: "yogurt", img: "images/w26.png" },
-                { id: 132, name: "PRO / مشروب القهوة مع بروتين", price: 8.00, sub: "yogurt", img: "images/w27.jpg" },
-                { id: 133, name: "GO /مشروب قهوة مثلج ", price: 8.00, sub: "yogurt", img: "images/w28.jpg" },
-                { id: 134, name: "حمص صغير ", price: 5.00, sub: "white_cheese", img: "images/w29.webp" },
-                { id: 135, name: "דני /برلة صفراء", price: 3.00, sub: "yogurt", img: "images/w30.jpg" },
-                { id: 136, name: "برلة سوداء /דני", price: 3.00, sub: "yogurt", img: "images/w31.jpg" },
-                { id: 137, name: "حلوه مغطاة بشكلاته %4.5 دهون / דנןנה", price: 5.00, sub: "yogurt", img: "images/w32.jpg" },
-                { id: 138, name: "برلة زبادي بنكهة الفراوله %3 دهون", price: 3.00, sub: "yogurt", img: "images/w33.png" },
-                { id: 139, name: "برلة مع شكولاته الراس", price: 7.00, sub: "yogurt", img: "images/w34.webp" },
-                { id: 140, name: "برله بدون شكلاتة الراس", price: 5.00, sub: "yogurt", img: "images/w35.jpg" },
-                { id: 141, name: "גמאדים / قماديم اطفال ", price: 3.00, sub: "yogurt", img: "images/w36.png" },
-                { id: 142, name: "yaplait / مشروب الفراولة ", price: 5.00, sub: "yogurt", img: "images/w37.jpg" },
-                { id: 143, name: "مشروب زبادي דנונה", price: 7.00, sub: "yogurt", img: "images/w38.jpg" }
+                { id: 101, name: "جبنة بيضاء بنسبة 9% دهون ", price: 7.00, sub: "white_cheese", img: "https://noyhasade.b-cdn.net/wp-content/uploads/2026/03/7290000047942_600.jpg", available: true, featured: true, offerLabel: "عرض خاص • طازج يوميًا", oldPrice: 9.00, bannerImg: "https://images.unsplash.com/photo-1628088062854-d1870b4553da?w=1200&auto=format&fit=crop&q=80" },
+                { id: 102, name: "حليب مدعم بنسبة 3% دهون", price: 9.00, sub: "yogurt", img: "https://noyhasade.b-cdn.net/wp-content/uploads/2020/09/7290107932080-600-fix.jpg", available: true },
+                { id: 103, name: "جبنة صفراء شرائح فاخرة", price: 14.00, sub: "yellow_cheese", img: "https://images.unsplash.com/photo-1624806992066-5ffcf7ca186b?w=400", available: true },
+                { id: 104, name: "جبنة قشقوان قالب ممتاز", price: 19.00, sub: "yellow_cheese", img: "https://images.unsplash.com/photo-1608686207856-001b95cf60ca?w=400", available: true },
+                { id: 105, name: "حليب طازج كامل الدسم 1 لتر", price: 6.50, sub: "yogurt", img: "https://images.unsplash.com/photo-1563636619-e9143da7973b?w=400", available: true },
+                { id: 106, name: "لبن شمينت غني بالدسم", price: 3.50, sub: "yogurt", img: "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400", available: true },
+                { id: 107, name: "تيسع خوز مع حبه/קוטג", price: 7.00, sub: "white_cheese", img: "./images/w1.jpg", available: true },
+                { id: 108, name: "كوتج زتون/ קוטג זית", price: 7.00, sub: "white_cheese", img: "./images/w2.WEBP", available: true },
+                { id: 109, name: "קוטג / كوتج", price: 7.00, sub: "white_cheese", img: "./images/w3.webp", available: true },
+                { id: 110, name: "لبنه %5 / גבינה לבנה", price: 7.00, sub: "white_cheese", img: "./images/w4.png", available: true },
+                { id: 111, name: "קרם גבינת שמנת /شمينة طبيعية", price: 7.00, sub: "white_cheese", img: "./images/w5.webp", available: true },
+                { id: 112, name: "גבינה מותכת / جبنة العزابي", price: 4.00, sub: "white_cheese", img: "./images/w6.jpg", available: true },
+                { id: 113, name: "גבינה זיתים ירוקים / جبنة 200גרם ", price: 8.00, sub: "white_cheese", img: "./images/w7.webp", available: true },
+                { id: 114, name: "גבינה לבנה / جبنة بيضاء تيسع خوز بدون حبه", price: 7.00, sub: "white_cheese", img: "./images/w8.webp", available: true },
+                { id: 115, name: "גבנת שמנת / شمينت جبنه طبيعية دسم%25", price: 7.00, sub: "white_cheese", img: "./images/w9.jpg", available: true },
+                { id: 116, name: "جبنه / SKY Cheese", price: 7.00, sub: "white_cheese", img: "./images/w10.webp", available: true },
+                { id: 117, name: "شمينت عاديه%15دسم", price: 3.00, sub: "white_cheese", img: "./images/w12.jpg", available: true },
+                { id: 118, name: "كريمة كعك %32 دسم / שמנת מתוקה 250מ'ל", price: 5.00, sub: "white_cheese", img: "./images/w13.jpg", available: true },
+                { id: 119, name: "كريمة للطبخ %15 دسم / שמנת מתוקה 250מ'ל", price: 5.00, sub: "white_cheese", img: "./images/w14.jpg", available: true },
+                { id: 120, name: "شمينت %27 دسم", price: 5.00, sub: "white_cheese", img: "./images/w15.jpg", available: true },
+                { id: 121, name: "אשל תנובה לבן %4.5 שומן", price: 4.00, sub: "white_cheese", img: "./images/w16.jpg", available: true },
+                { id: 122, name: "حليب شتراوس 2لتر/ חלב מועשר 2לטר", price: 7.00, sub: "yogurt", img: "./images/w17.png", available: true },
+                { id: 123, name: "حليب شتراوس 1 لتر 1%دسم / חלב מועשר 1 לטר %1 שומן ", price: 7.00, sub: "yogurt", img: "./images/w18.webp", available: true },
+                { id: 124, name: "حليب شتراوس 1 لتر 3%دسم / חלב מועשר 1 לטר 3% שומן ", price: 7.00, sub: "yogurt", img: "./images/w19.png", available: true },
+                { id: 125, name: "נטול לקטוז חלב %2שומן 1לטר", price: 7.00, sub: "yogurt", img: "./images/w20.jpg", available: true },
+                { id: 126, name: "חלב טרה 2% שומן حليب ", price: 7.00, sub: "yogurt", img: "./images/w21.webp", available: true },
+                { id: 127, name: "حليب %4 دسم", price: 7.00, sub: "yogurt", img: "./images/w22.jpg", available: true },
+                { id: 128, name: "حليب طازا %3 دسم", price: 7.00, sub: "yogurt", img: "./images/w23.jpg", available: true },
+                { id: 129, name: "شوكه 1 لتر /שוקו ", price: 10.00, sub: "yogurt", img: "images/w24.png", available: true },
+                { id: 130, name: "שוקו /شوكه صغيره", price: 5.00, sub: "yogurt", img: "./images/w25.jpg", available: true },
+                { id: 131, name: "شوكو صغيره%1.5 دسم", price: 3.00, sub: "yogurt", img: "images/w26.png", available: true },
+                { id: 132, name: "PRO / مشروب القهوة مع بروتين", price: 8.00, sub: "yogurt", img: "./images/w27.jpg", available: true },
+                { id: 133, name: "GO /مشروب قهوة مثلج ", price: 8.00, sub: "yogurt", img: "./images/w28.jpg", available: true },
+                { id: 134, name: "حمص صغير ", price: 5.00, sub: "white_cheese", img: "./images/w29.webp", available: true },
+                { id: 135, name: "דני /برلة صفراء", price: 3.00, sub: "yogurt", img: "./images/w30.jpg", available: true },
+                { id: 136, name: "برلة سوداء /דני", price: 3.00, sub: "yogurt", img: "./images/w31.jpg", available: true },
+                { id: 137, name: "حلوه مغطاة بشكلاته %4.5 دهون / דנןנה", price: 5.00, sub: "yogurt", img: "./images/w32.jpg", available: true },
+                { id: 138, name: "برلة زبادي بنكهة الفراوله %3 دهون", price: 3.00, sub: "yogurt", img: "./images/w33.png", available: true },
+                { id: 139, name: "برلة مع شكولاته الراس", price: 7.00, sub: "yogurt", img: "./images/w34.webp", available: true },
+                { id: 140, name: "برله بدون شكلاتة الراس", price: 5.00, sub: "yogurt", img: "./images/w35.jpg", available: true },
+                { id: 141, name: "גמאדים / قماديم اطفال ", price: 3.00, sub: "yogurt", img: "images/w36.png", available: true },
+                { id: 142, name: "yaplait / مشروب الفراولة ", price: 5.00, sub: "yogurt", img: "./images/w37.jpg", available: true },
+                { id: 143, name: "مشروب زبادي דנונה", price: 7.00, sub: "yogurt", img: "./images/w38.jpg", available: true }
             ],
             grocery: [
-                { id: 301, name: "زيت ذرة نقي عالي الجودة", price: 35.00, sub: "oils", img: "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=400" },
-                { id: 302, name: "أرز بسمتي حبة طويلة 5 كجم", price: 45.00, sub: "rice_beans", img: "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400" },
-                { id: 303, name: "صلصة طماطم عبوة توفيرية", price: 5.00, sub: "canned", img: "https://images.unsplash.com/photo-1582284540020-8acbe03f4924?w=400" },
-                { id: 304, name: "مكرونة سباجيتي إيطالية", price: 4.50, sub: "rice_beans", img: "https://images.unsplash.com/photo-1551462147-37885acc36f1?w=400" },
-                { id: 305, name: "سكر أبيض نقي ناعم 1 كجم", price: 4.00, sub: "drinks", img: "https://images.unsplash.com/photo-1581441363689-1f3c3c414635?w=400" },
-                { id: 306, name: "قهوة عربية مطحونة بالهيل", price: 20.00, sub: "drinks", img: "https://images.unsplash.com/photo-1559525839-b184a4d698c7?w=400" },
-                { id: 307, name: "علبة تونة بالزيت نخب أول", price: 6.50, sub: "canned", img: "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=400" },
-                { id: 308, name: "عدس مجروش فاخر للشوربة", price: 8.00, sub: "rice_beans", img: "https://images.unsplash.com/photo-1515942400420-2b98fed1f515?w=400" },
-                { id: 309, name: "عدس للشوربة", price: 10.00, sub: "rice_beans", img: "https://mosbatesabz.com/mag/wp-content/uploads/2024/07/lentils-1.jpg" }
+                { id: 301, name: "زيت ذرة نقي عالي الجودة", price: 35.00, sub: "oils", img: "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=400", available: true },
+                { id: 302, name: "أرز بسمتي حبة طويلة 5 كجم", price: 45.00, sub: "rice_beans", img: "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400", available: true, featured: true, offerLabel: "عرض التوفير العائلي • تموين", oldPrice: 52.00, bannerImg: "https://images.unsplash.com/photo-1542838132-92c53300491e?w=1200&auto=format&fit=crop&q=80" },
+                { id: 303, name: "صلصة طماطم عبوة توفيرية", price: 5.00, sub: "canned", img: "https://images.unsplash.com/photo-1582284540020-8acbe03f4924?w=400", available: true },
+                { id: 304, name: "مكرونة سباجيتي إيطالية", price: 4.50, sub: "rice_beans", img: "https://images.unsplash.com/photo-1551462147-37885acc36f1?w=400", available: true },
+                { id: 305, name: "سكر أبيض نقي ناعم 1 كجم", price: 4.00, sub: "drinks", img: "https://images.unsplash.com/photo-1581441363689-1f3c3c414635?w=400", available: true },
+                { id: 306, name: "قهوة عربية مطحونة بالهيل", price: 20.00, sub: "drinks", img: "https://images.unsplash.com/photo-1559525839-b184a4d698c7?w=400", available: true },
+                { id: 307, name: "علبة تونة بالزيت نخب أول", price: 6.50, sub: "canned", img: "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=400", available: true },
+                { id: 308, name: "عدس مجروش فاخر للشوربة", price: 8.00, sub: "rice_beans", img: "https://images.unsplash.com/photo-1515942400420-2b98fed1f515?w=400", available: true },
+                { id: 309, name: "عدس للشوربة", price: 10.00, sub: "rice_beans", img: "https://mosbatesabz.com/mag/wp-content/uploads/2024/07/lentils-1.jpg", available: true }
             ],
             bakery: [
-                { id: 401, name: "خبز قمح كامل طازج ساخن", price: 8.00, sub: "all", img: "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400" },
-                { id: 402, name: "كرواسون فرنسي بالزبدة الهشة", price: 5.00, sub: "all", img: "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?w=400" },
-                { id: 403, name: "كعك بالسمسم مقرمش بلدية", price: 12.00, sub: "all", img: "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=400" },
-                { id: 404, name: "خبز حمام (صمون) للسندوتشات", price: 6.00, sub: "all", img: "https://images.unsplash.com/photo-1534620808146-d33bb39128b2?w=400" }
+                { id: 401, name: "خبز قمح كامل طازج ساخن", price: 8.00, sub: "all", img: "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400", available: true, featured: true, offerLabel: "طازج من الفرن الآن", bannerImg: "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1200&auto=format&fit=crop&q=80" },
+                { id: 402, name: "كرواسون فرنسي بالزبدة الهشة", price: 5.00, sub: "all", img: "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?w=400", available: true },
+                { id: 403, name: "كعك بالسمسم مقرمش بلدية", price: 12.00, sub: "all", img: "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=400", available: true },
+                { id: 404, name: "خبز حمام (صمون) للسندوتشات", price: 6.00, sub: "all", img: "https://images.unsplash.com/photo-1534620808146-d33bb39128b2?w=400", available: true }
             ],
             sweets: [
-                { id: 501, name: "شوكولاتة فاخرة مشكلة كادبوري", price: 15.00, sub: "chocolate", img: "https://images.unsplash.com/photo-1548814971-12502693faaf?w=400" },
-                { id: 502, name: "بسكويت شاي سادة مقرمش عبوة ترويجية", price: 8.00, sub: "biscuits", img: "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400" },
-                { id: 503, name: "شيبس بطاطس طبيعي بنكهة الملح", price: 5.00, sub: "chips", img: "https://images.unsplash.com/photo-1566478989037-e924e50ba09c?w=400" },
-                { id: 504, name: "بقلاوة عربية مشكلة بالفستق الحلبي", price: 45.00, sub: "chocolate", img: "https://images.unsplash.com/photo-1534080391025-4979e831447d?w=400" }
+                { id: 501, name: "شوكولاتة فاخرة مشكلة كادبوري", price: 15.00, sub: "chocolate", img: "https://images.unsplash.com/photo-1548814971-12502693faaf?w=400", available: true, featured: true, offerLabel: "عرض الحلوى المميز", oldPrice: 18.00, bannerImg: "https://images.unsplash.com/photo-1548814971-12502693faaf?w=1200&auto=format&fit=crop&q=80" },
+                { id: 502, name: "بسكويت شاي سادة مقرمش عبوة ترويجية", price: 8.00, sub: "biscuits", img: "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400", available: true },
+                { id: 503, name: "شيبس بطاطس طبيعي بنكهة الملح", price: 5.00, sub: "chips", img: "https://images.unsplash.com/photo-1566478989037-e924e50ba09c?w=400", available: true },
+                { id: 504, name: "بقلاوة عربية مشكلة بالفستق الحلبي", price: 45.00, sub: "chocolate", img: "https://images.unsplash.com/photo-1534080391025-4979e831447d?w=400", available: true }
+            ],
+            kids: [
+                { id: 701, name: "حليب أطفال مدعم بالفيتامينات مرحلة 1", price: 55.00, sub: "baby_food", img: "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=400", available: true, featured: true, offerLabel: "الأهم للأطفال • متوفر الآن", oldPrice: 64.00, bannerImg: "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=1200&auto=format&fit=crop&q=80" },
+                { id: 702, name: "حفاضات أطفال فائقة الامتصاص عبوة توفيرية", price: 42.00, sub: "diapers", img: "https://images.unsplash.com/photo-1584839404042-8bc21d240e91?w=400", available: true, featured: true, offerLabel: "عرض قسم الأطفال", oldPrice: 49.00, bannerImg: "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=1200&auto=format&fit=crop&q=80" },
+                { id: 703, name: "مناديل مبللة للأطفال خالية من العطور 3 عبوات", price: 15.00, sub: "diapers", img: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400", available: true },
+                { id: 704, name: "سيريلاك قمح وفواكه مغذي للأطفال", price: 18.00, sub: "baby_food", img: "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400", available: true },
+                { id: 705, name: "شامبو وغسول لطيف لا يسبب الدموع للأطفال", price: 16.00, sub: "baby_care", img: "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=400", available: true },
+                { id: 706, name: "كريم حماية وتلطيف بشرة الطفل", price: 14.00, sub: "baby_care", img: "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400", available: true },
+                { id: 707, name: "بسكويت أطفال هش وسهل الذوبان", price: 7.00, sub: "kids_snacks", img: "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400", available: true },
+                { id: 708, name: "لعبة مكعبات تعليمية ملونة للأطفال", price: 25.00, sub: "kids_snacks", img: "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=400", available: false }
             ],
             homecare: [
-                { id: 601, name: "سائل جلي مركز للأطباق فيري", price: 12.00, sub: "cleaners", img: "https://images.unsplash.com/photo-1583947215259-38e31be8751f?w=400" },
-                { id: 602, name: "مسحوق غسيل أوتوماتيك اريال 5 كجم", price: 48.00, sub: "laundry", img: "https://images.unsplash.com/photo-1563453392212-326f5e854473?w=400" },
-                { id: 603, name: "منظف ومعطر أرضيات برائحة اللافندر", price: 15.00, sub: "cleaners", img: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=400" },
-                { id: 604, name: "مناديل ورقية ناعمة عبوة توفيرية", price: 20.00, sub: "papers", img: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400" }
+                { id: 601, name: "سائل جلي مركز للأطباق فيري", price: 12.00, sub: "cleaners", img: "https://images.unsplash.com/photo-1583947215259-38e31be8751f?w=400", available: true },
+                { id: 602, name: "مسحوق غسيل أوتوماتيك اريال 5 كجم", price: 48.00, sub: "laundry", img: "https://images.unsplash.com/photo-1563453392212-326f5e854473?w=400", available: true, featured: true, offerLabel: "عرض المنظفات الكبرى", oldPrice: 56.00, bannerImg: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=1200&auto=format&fit=crop&q=80" },
+                { id: 603, name: "منظف ومعطر أرضيات برائحة اللافندر", price: 15.00, sub: "cleaners", img: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=400", available: true },
+                { id: 604, name: "مناديل ورقية ناعمة عبوة توفيرية", price: 20.00, sub: "papers", img: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400", available: true }
             ]
         };
 
@@ -2199,6 +2781,7 @@
             grocery: INITIAL_SHOWCASE_LIMIT,
             bakery: INITIAL_SHOWCASE_LIMIT,
             sweets: INITIAL_SHOWCASE_LIMIT,
+            kids: INITIAL_SHOWCASE_LIMIT,
             homecare: INITIAL_SHOWCASE_LIMIT
         };
 
@@ -2208,6 +2791,7 @@
             grocery: 'all',
             bakery: 'all',
             sweets: 'all',
+            kids: 'all',
             homecare: 'all'
         };
 
@@ -2248,7 +2832,7 @@
         }
 
         // ========================================================
-        // إدارة القائمة الرئيسية والتنقل السلس
+        // إدارة القائمة الرئيسية والتنقل السلس وسلايدر الفئات العلوي
         // ========================================================
         function toggleAlbarakaMenu(open) {
             const drawer = document.getElementById('albaraka-side-menu');
@@ -2272,7 +2856,7 @@
         function smoothScrollTo(elementId) {
             const target = document.getElementById(elementId);
             if (!target) return;
-            const headerOffset = (document.querySelector('.custom-premium-header')?.offsetHeight || 74) + 14;
+            const headerOffset = (document.querySelector('.custom-premium-header')?.offsetHeight || 74) + (document.querySelector('.top-categories-marquee-bar')?.offsetHeight || 54) + 14;
             const baseScroll = document.body.dataset.scrollLocked === 'true' ? savedScrollY : window.scrollY;
             const y = target.getBoundingClientRect().top + baseScroll - headerOffset;
             window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
@@ -2280,6 +2864,7 @@
 
         function jumpToCoreCategory(anchorId) {
             setActiveDockPill(anchorId);
+            setActiveTopSliderChip(anchorId);
             smoothScrollTo(anchorId);
         }
 
@@ -2291,6 +2876,71 @@
                     pill.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
                 }
             });
+        }
+
+        function setActiveTopSliderChip(anchorId) {
+            document.querySelectorAll('#top-categories-track .top-cat-slide-chip').forEach((chip) => {
+                const isMatch = chip.dataset.topCat === anchorId;
+                chip.classList.toggle('is-active', isMatch);
+                if (isMatch) {
+                    chip.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+                }
+            });
+        }
+
+        function scrollTopCategoriesTrack(direction) {
+            const track = document.getElementById('top-categories-track');
+            if (!track) return;
+            track.scrollBy({ left: direction * 220, behavior: 'smooth' });
+        }
+
+        function goToCategoryFromTopSlider(anchorId, catKey) {
+            setActiveTopSliderChip(anchorId);
+            setActiveDockPill(anchorId);
+            if (catKey && showcaseLimitsState[catKey] !== undefined) {
+                showcaseLimitsState[catKey] = INITIAL_SHOWCASE_LIMIT;
+                activeSubFilters[catKey] = 'all';
+                const section = document.getElementById(anchorId);
+                if (section) {
+                    section.querySelectorAll('.filter-btn').forEach((btn, idx) => {
+                        btn.classList.toggle('active', idx === 0);
+                    });
+                }
+                renderShowcaseCategory(catKey, 'all');
+            }
+            smoothScrollTo(anchorId);
+        }
+
+        function goToProductInCategory(catKey, productId) {
+            if (!catKey || !storeProductsDatabase[catKey]) return;
+            const anchorId = `${catKey.replace('_', '-')}-anchor`;
+            const catList = storeProductsDatabase[catKey] || [];
+            const prodIdx = catList.findIndex(item => item.id === productId);
+            const requiredLimit = prodIdx >= 0
+                ? Math.ceil((prodIdx + 1) / SHOW_MORE_STEP) * SHOW_MORE_STEP
+                : INITIAL_SHOWCASE_LIMIT;
+
+            showcaseLimitsState[catKey] = Math.max(INITIAL_SHOWCASE_LIMIT, requiredLimit);
+            activeSubFilters[catKey] = 'all';
+            const section = document.getElementById(anchorId);
+            if (section) {
+                section.querySelectorAll('.filter-btn').forEach((btn, idx) => {
+                    btn.classList.toggle('active', idx === 0);
+                });
+            }
+            renderShowcaseCategory(catKey, 'all');
+            setActiveTopSliderChip(anchorId);
+            setActiveDockPill(anchorId);
+            smoothScrollTo(anchorId);
+
+            setTimeout(() => {
+                const card = document.querySelector(`.premium-product-card[data-product-id="${productId}"]`);
+                if (card) {
+                    card.scrollIntoView({ behavior: "smooth", block: "center" });
+                    card.classList.add("highlight-product-gold");
+                    setTimeout(() => card.classList.remove("highlight-product-gold"), 2200);
+                }
+            }, 340);
         }
 
         function navigateFromMenu(action) {
@@ -2322,11 +2972,13 @@
                 renderShowcaseCategory(catKey, 'all');
             }
             setActiveDockPill(anchorId);
+            setActiveTopSliderChip(anchorId);
             setTimeout(() => smoothScrollTo(anchorId), 180);
         }
 
         // ========================================================
         // عرض المنتجات وتفعيل خيار الإغلاق التلقائي ذكياً عند الانتقال
+        // + إظهار حالة عدم التوفر للزبون
         // ========================================================
         function initializeAllShowcases() {
             Object.keys(storeProductsDatabase).forEach(catKey => {
@@ -2336,6 +2988,15 @@
 
         function escapeJsString(str) {
             return String(str || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/"/g, '&quot;');
+        }
+
+        function showDynamicIslandNotice(text) {
+            const island = document.getElementById('tanqar-dynamic-island');
+            if (!island) return;
+            island.textContent = text;
+            island.classList.add('show');
+            clearTimeout(island._hideTimer);
+            island._hideTimer = setTimeout(() => island.classList.remove('show'), 2400);
         }
 
         function renderShowcaseCategory(catKey, subFilter) {
@@ -2357,17 +3018,33 @@
             productsToRender.forEach(prod => {
                 const safeName = escapeJsString(prod.name || 'منتج دكانة طنقر');
                 const imgSrc = prod.img || FALLBACK_IMG;
+                const isAvailable = prod.available !== false;
+
+                const offerRibbonHTML = (isAvailable && prod.offerLabel)
+                    ? `<span class="product-offer-ribbon">${prod.offerLabel}</span>`
+                    : '';
+
+                const unavailableOverlayHTML = !isAvailable
+                    ? `<div class="product-unavailable-overlay"><span class="product-unavailable-badge">المنتج حاليًا غير متوفر</span></div>`
+                    : '';
+
+                const footerActionHTML = isAvailable
+                    ? `<button type="button" class="circle-add-btn" aria-label="إضافة ${safeName}"
+                               onclick="animateAndAddProduct(event, ${prod.id}, '${safeName}', ${prod.price})">+</button>`
+                    : `<span class="unavailable-status-pill">غير متوفر</span>`;
+
                 const cardHTML = `
-                    <article class="premium-product-card" data-product-id="${prod.id}">
+                    <article class="premium-product-card ${isAvailable ? '' : 'is-unavailable'}" data-product-id="${prod.id}">
                         <div class="product-img-frame">
+                            ${offerRibbonHTML}
+                            ${unavailableOverlayHTML}
                             <img src="${imgSrc}" alt="${prod.name || 'منتج'}" loading="lazy"
                                  onerror="handleImgError(this)">
                         </div>
                         <h4>${prod.name || 'منتج طازج'}</h4>
                         <div class="card-footer">
-                            <span class="price-tag">${(prod.price || 0).toFixed(2)} ₪</span>
-                            <button type="button" class="circle-add-btn" aria-label="إضافة ${safeName}"
-                                    onclick="animateAndAddProduct(event, ${prod.id}, '${safeName}', ${prod.price})">+</button>
+                            <span class="price-tag ${isAvailable ? '' : 'unavailable-price'}">${(prod.price || 0).toFixed(2)} ₪</span>
+                            ${footerActionHTML}
                         </div>
                     </article>
                 `;
@@ -2453,7 +3130,7 @@
         }
 
         // ========================================================
-        // مراقبة دخول وخروج الأقسام الأساسية لتفعيل القائمة العائمة وتفريغ الأقسام
+        // مراقبة دخول وخروج الأقسام الأساسية لتفعيل القائمة العائمة وسلايدر الفئات وتفريغ الأقسام
         // ========================================================
         (function initCoreCategoriesFloatingDock() {
             const dock = document.getElementById('tanqar-core-floating-dock');
@@ -2471,7 +3148,7 @@
                     return;
                 }
 
-                const headerHeight = (document.querySelector('.custom-premium-header')?.offsetHeight || 74) + 18;
+                const headerHeight = (document.querySelector('.custom-premium-header')?.offsetHeight || 74) + (document.querySelector('.top-categories-marquee-bar')?.offsetHeight || 54) + 18;
                 const zoneRect = coreZone.getBoundingClientRect();
                 const viewportH = window.innerHeight || document.documentElement.clientHeight;
 
@@ -2502,6 +3179,10 @@
 
                 document.querySelectorAll('#tanqar-core-floating-dock .core-dock-pill').forEach((pill) => {
                     pill.classList.toggle('is-active', pill.dataset.dockTarget === activeSectionId);
+                });
+
+                document.querySelectorAll('#top-categories-track .top-cat-slide-chip').forEach((chip) => {
+                    chip.classList.toggle('is-active', chip.dataset.topCat === activeSectionId);
                 });
             }
 
@@ -2606,8 +3287,22 @@
             requestAnimationFrame(step);
         }
 
+        function findProductById(id) {
+            for (const list of Object.values(storeProductsDatabase)) {
+                const found = list.find(p => p.id === id);
+                if (found) return found;
+            }
+            return null;
+        }
+
         function animateAndAddProduct(event, id, name, price) {
-            const btnElement = event.currentTarget;
+            const prodRecord = findProductById(id);
+            if (prodRecord && prodRecord.available === false) {
+                showDynamicIslandNotice('عذرًا، المنتج حاليًا غير متوفر');
+                return;
+            }
+
+            const btnElement = event ? event.currentTarget : null;
             const basketBtn = document.getElementById('main-basket-btn');
             const productCard = btnElement ? btnElement.closest('.premium-product-card') : null;
 
@@ -2616,7 +3311,9 @@
                 setTimeout(() => productCard.classList.remove("island-pulse"), 450);
             }
 
-            const productImg = productCard ? productCard.querySelector('.product-img-frame img') : null;
+            const productImg = productCard
+                ? productCard.querySelector('.product-img-frame img')
+                : document.getElementById('slider-product-thumb');
             launchProductFlightFromPlusBtn(btnElement, productImg, basketBtn);
 
             const existing = userCartList.find(item => item.id === id);
@@ -2730,28 +3427,28 @@
             let customerWazeURL = "";
 
             const modalHTML = `
-                <div id="albaraka-sky-modal" style="position: fixed; inset: 0; background: rgba(2, 6, 23, 0.55); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); display: flex; align-items: center; justify-content: center; z-index: 10020; padding: 16px;">
-                    <div style="background: #fffef0; border: 2px solid rgba(234, 179, 8, 0.65); width: 100%; max-width: 420px; padding: 26px 20px; border-radius: 24px; box-shadow: 0 24px 48px rgba(0, 0, 0, 0.25); text-align: center;">
+                <div id="albaraka-sky-modal" style="position: fixed; inset: 0; background-color: rgba(2, 6, 23, 0.65); display: flex; align-items: center; justify-content: center; z-index: 10020; padding: 16px;">
+                    <div style="background-color: #fffef0; border: 2px solid #eab308; width: 100%; max-width: 420px; padding: 26px 20px; border-radius: 24px; box-shadow: 0 24px 48px rgba(0, 0, 0, 0.25); text-align: center;">
                         <h3 style="margin: 0 0 14px; font-size: 19px; font-weight: 900; color: #854d0e;">إتمام طلبك من دكانة طنقر</h3>
 
                         <div style="margin-bottom: 16px; text-align: right;">
                             <label for="modal-cust-name" style="display: block; font-size: 13px; font-weight: 800; color: #713f12; margin-bottom: 6px;">الاسم الكامل:</label>
-                            <input type="text" id="modal-cust-name" placeholder="اكتب اسمك هنا..." style="width: 100%; padding: 12px 14px; border: 1.5px solid rgba(234, 179, 8, 0.45); border-radius: 14px; font-size: 14px; font-weight: 700; outline: none; background: #ffffff; color: #1e293b;">
+                            <input type="text" id="modal-cust-name" placeholder="اكتب اسمك هنا..." style="width: 100%; padding: 12px 14px; border: 1.5px solid #eab308; border-radius: 14px; font-size: 14px; font-weight: 700; outline: none; background-color: #ffffff; color: #1e293b;">
                         </div>
 
                         <div style="margin-bottom: 20px; text-align: right;">
                             <label style="display: block; font-size: 13px; font-weight: 800; color: #713f12; margin-bottom: 6px;">موقع التوصيل عبر Waze:</label>
-                            <button type="button" id="geo-location-btn" style="width: 100%; padding: 13px; border: 2px dashed #ca8a04; border-radius: 14px; background: rgba(254, 240, 138, 0.35); color: #854d0e; font-size: 13px; font-weight: 800; cursor: pointer;">
+                            <button type="button" id="geo-location-btn" style="width: 100%; padding: 13px; border: 2px dashed #ca8a04; border-radius: 14px; background-color: #fef9c3; color: #854d0e; font-size: 13px; font-weight: 800; cursor: pointer;">
                                 مشاركة الموقع الجغرافي لفتح Waze
                             </button>
                             <div id="geo-status" style="font-size: 12px; font-weight: 800; margin-top: 8px; text-align: center; display: none;"></div>
                         </div>
 
                         <div style="display: flex; gap: 10px;">
-                            <button type="button" id="modal-submit-btn" style="flex: 1.4; background: linear-gradient(135deg, #eab308, #ca8a04); color: #1e293b; border: none; padding: 13px; border-radius: 999px; font-size: 14px; font-weight: 900; cursor: pointer;">
+                            <button type="button" id="modal-submit-btn" style="flex: 1.4; background-color: #eab308; color: #1e293b; border: none; padding: 13px; border-radius: 999px; font-size: 14px; font-weight: 900; cursor: pointer;">
                                 إرسال عبر WhatsApp
                             </button>
-                            <button type="button" id="modal-close-btn" style="flex: 0.6; background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; padding: 13px; border-radius: 999px; font-size: 13px; font-weight: 800; cursor: pointer;">
+                            <button type="button" id="modal-close-btn" style="flex: 0.6; background-color: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; padding: 13px; border-radius: 999px; font-size: 13px; font-weight: 800; cursor: pointer;">
                                 إلغاء
                             </button>
                         </div>
@@ -2793,7 +3490,7 @@
                         customerLon = position.coords.longitude;
                         customerWazeURL = `https://www.waze.com/ul?ll=${customerLat},${customerLon}&navigate=yes`;
 
-                        locationBtn.style.background = "#dcfce7";
+                        locationBtn.style.backgroundColor = "#dcfce7";
                         locationBtn.style.borderColor = "#16a34a";
                         locationBtn.style.color = "#166534";
                         locationBtn.textContent = "تم تحديد الموقع وربطه بـ Waze";
@@ -2923,6 +3620,7 @@
                     dropdown.innerHTML = `<div class="liquid-empty-state">لا توجد منتجات مطابقة لـ "<strong>${rawQuery}</strong>"</div>`;
                 } else {
                     matches.slice(0, 8).forEach(prod => {
+                        const isAvail = prod.available !== false;
                         const div = document.createElement("div");
                         div.className = "liquid-result-item";
                         div.innerHTML = `
@@ -2932,7 +3630,9 @@
                                 </div>
                                 <span class="liquid-item-title">${highlightMatch(prod.name, rawQuery)}</span>
                             </div>
-                            <span class="liquid-item-btn">${prod.price.toFixed(2)} ₪</span>
+                            <span class="liquid-item-btn ${isAvail ? '' : 'unavailable'}">
+                                ${isAvail ? `${prod.price.toFixed(2)} ₪` : 'غير متوفر حاليًا'}
+                            </span>
                         `;
 
                         div.addEventListener("click", () => {
@@ -2987,6 +3687,154 @@
         })();
 
         // ========================================================
+        // السلايدر الذكي للعروض والمنتجات المهمة والمتوفرة فقط + زر الذهاب للقسم
+        // ========================================================
+        function buildSmartOfferSlides() {
+            const categoryLabels = {
+                cold_drinks: "المشروبات الباردة",
+                dairy: "الألبان والأجبان",
+                bakery: "المخبوزات والحلويات",
+                grocery: "مواد التموين",
+                sweets: "حلويات ومسليات",
+                kids: "قسم الأطفال",
+                homecare: "العناية والمنظفات"
+            };
+
+            const smartProductSlides = [];
+            Object.entries(storeProductsDatabase).forEach(([catKey, items]) => {
+                items.forEach(prod => {
+                    // يضمن السلايدر الذكي عرض المنتجات المهمة والمتوفرة فقط تلقائيًا
+                    if (prod.featured === true && prod.available !== false) {
+                        smartProductSlides.push({
+                            type: "product",
+                            badge: prod.offerLabel || `عرض مميز • ${categoryLabels[catKey] || "دكانة طنقر"}`,
+                            bgImg: prod.bannerImg || "https://images.unsplash.com/photo-1601598851547-4302969d0614?q=80&w=1200&auto=format&fit=crop",
+                            product: prod,
+                            catKey,
+                            title: prod.name.trim(),
+                            sub: `متوفر الآن في قسم ${categoryLabels[catKey] || "المتجر"} — اطلبه مباشرة أو انتقل للقسم لإكمال تسوقك`
+                        });
+                    }
+                });
+            });
+
+            const baseSlides = [
+                {
+                    type: "general",
+                    badge: "دكانة طنقر • اللقية",
+                    bgImg: "https://images.unsplash.com/photo-1601598851547-4302969d0614?q=80&w=1200&auto=format&fit=crop",
+                    title: "جودة مختارة بعناية",
+                    sub: "شغفنا هو تقديم الأفضل، لأسلوب حياة صحي ومتميز"
+                },
+                {
+                    type: "general",
+                    badge: "مخبوزات طازجة",
+                    bgImg: "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1200&auto=format&fit=crop&q=80",
+                    title: "مخبوزات طازجة يوميًا",
+                    sub: "أصناف متنوعة من الخبز والمعجنات الطازجة"
+                }
+            ];
+
+            return [...smartProductSlides, ...baseSlides];
+        }
+
+        function initSmartSlider() {
+            const slides = buildSmartOfferSlides();
+            if (!slides.length) return;
+
+            let currentIdx = 0;
+            let sliderTimer = null;
+
+            const imgEl = document.getElementById('main-dynamic-slide');
+            const badgeEl = document.getElementById('slider-badge-pill');
+            const layoutEl = document.getElementById('slider-offer-layout');
+            const thumbBoxEl = document.getElementById('slider-product-thumb-box');
+            const thumbImgEl = document.getElementById('slider-product-thumb');
+            const titleEl = document.getElementById('slider-main-title');
+            const subEl = document.getElementById('slider-sub-title');
+            const actionsEl = document.getElementById('slider-offer-actions');
+            const priceChipEl = document.getElementById('slider-price-chip');
+            const quickAddBtn = document.getElementById('slider-quick-add-btn');
+            const goCategoryBtn = document.getElementById('slider-go-category-btn');
+            const dotsBar = document.getElementById('slider-dots-bar');
+
+            if (!imgEl || !titleEl || !subEl) return;
+
+            function renderDots() {
+                if (!dotsBar) return;
+                dotsBar.innerHTML = '';
+                slides.forEach((_, idx) => {
+                    const dot = document.createElement('button');
+                    dot.type = 'button';
+                    dot.className = `slider-dot ${idx === currentIdx ? 'active' : ''}`;
+                    dot.setAttribute('aria-label', `الشريحة ${idx + 1}`);
+                    dot.addEventListener('click', () => {
+                        goToSlide(idx);
+                        restartTimer();
+                    });
+                    dotsBar.appendChild(dot);
+                });
+            }
+
+            function applySlideContent(slide) {
+                imgEl.src = slide.bgImg;
+                if (badgeEl) badgeEl.textContent = slide.badge;
+                titleEl.textContent = slide.title;
+                subEl.textContent = slide.sub;
+
+                if (slide.type === 'product' && slide.product) {
+                    layoutEl.classList.remove('is-general-slide');
+                    thumbBoxEl.style.display = 'flex';
+                    thumbImgEl.dataset.hasFailed = '';
+                    thumbImgEl.src = slide.product.img || FALLBACK_IMG;
+                    thumbImgEl.alt = slide.product.name;
+
+                    actionsEl.style.display = 'flex';
+                    const oldPriceHTML = slide.product.oldPrice
+                        ? `<del>${slide.product.oldPrice.toFixed(2)} ₪</del>`
+                        : '';
+                    priceChipEl.innerHTML = `${oldPriceHTML}${slide.product.price.toFixed(2)} ₪`;
+
+                    quickAddBtn.onclick = (e) => {
+                        animateAndAddProduct(e, slide.product.id, slide.product.name.trim(), slide.product.price);
+                    };
+
+                    if (goCategoryBtn) {
+                        goCategoryBtn.style.display = 'inline-flex';
+                        goCategoryBtn.onclick = () => {
+                            goToProductInCategory(slide.catKey, slide.product.id);
+                        };
+                    }
+                } else {
+                    layoutEl.classList.add('is-general-slide');
+                    thumbBoxEl.style.display = 'none';
+                    actionsEl.style.display = 'none';
+                }
+
+                renderDots();
+            }
+
+            function goToSlide(targetIdx) {
+                imgEl.style.opacity = "0.25";
+                setTimeout(() => {
+                    currentIdx = (targetIdx + slides.length) % slides.length;
+                    applySlideContent(slides[currentIdx]);
+                    imgEl.style.opacity = "1";
+                }, 260);
+            }
+
+            function restartTimer() {
+                if (sliderTimer) clearInterval(sliderTimer);
+                sliderTimer = setInterval(() => {
+                    goToSlide(currentIdx + 1);
+                }, 5200);
+            }
+
+            applySlideContent(slides[0]);
+            restartTimer();
+        }
+
+        // ========================================================
         // تحديث حالة الدوام والظهور الانسيابي المباشر للبطاقات
         // ========================================================
         function updateWorkingHoursStatus() {
@@ -3039,43 +3887,9 @@
             refreshCartInterface();
             updateWorkingHoursStatus();
             initSmoothRevealObservers();
-
-            const slides = [
-                {
-                    img: "https://images.unsplash.com/photo-1601598851547-4302969d0614?q=80&w=1200&auto=format&fit=crop",
-                    title: "جودة مختارة بعناية",
-                    sub: "شغفنا هو تقديم الأفضل، لأسلوب حياة صحي ومتميز"
-                },
-                {
-                    img: "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1200&auto=format&fit=crop&q=80",
-                    title: "مخبوزات طازجة يوميًا",
-                    sub: "أصناف متنوعة من الخبز والمعجنات الطازجة"
-                },
-                {
-                    img: "https://images.unsplash.com/photo-1542838132-92c53300491e?w=1200&auto=format&fit=crop",
-                    title: "تسوق أسرع وأسهل",
-                    sub: "اختر منتجاتك وأتمم طلبك مباشرة عبر واتساب"
-                }
-            ];
-
-            let currentIdx = 0;
-            const imgEl = document.getElementById('main-dynamic-slide');
-            const titleEl = document.getElementById('slider-main-title');
-            const subEl = document.getElementById('slider-sub-title');
-
-            if (imgEl && titleEl && subEl) {
-                setInterval(() => {
-                    imgEl.style.opacity = "0.25";
-                    setTimeout(() => {
-                        currentIdx = (currentIdx + 1) % slides.length;
-                        imgEl.src = slides[currentIdx].img;
-                        titleEl.textContent = slides[currentIdx].title;
-                        subEl.textContent = slides[currentIdx].sub;
-                        imgEl.style.opacity = "1";
-                    }, 350);
-                }, 5000);
-            }
+            initSmartSlider();
         });
     </script>
 </body>
 </html>
+```[cite: 1]
