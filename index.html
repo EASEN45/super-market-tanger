@@ -1,8 +1,8 @@
-<!DOCTYPE html>
+0<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <link rel="manifest" href="manifest.json">
-    <meta name="apple-mobile-web-app-capable" content="yes">
+    <link 0rel="manifest" href="manifest.json">
+    <meta name="apple-mobile-web-app-capable" conte0nt="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="دكانة طنقر">
     <meta name="theme-color" content="#0b3f3b">
@@ -1247,30 +1247,28 @@
             line-height: 1.35;
         }
 
-        
-
         .core-category-section {
             scroll-margin-top: 94px;
             margin-top: 46px;
         }
 
         /* ========================================================
-           بانرات عناوين الفئات الرئيسية بصور ممتدة متناسقة مع الهواتف — لون سادة
+           بانرات عناوين الفئات الرئيسية بصور نحيفة وخفيفة جداً أنيقة
            ======================================================== */
         .category-hero-banner {
             position: relative;
             width: 100%;
-            min-height: 210px;
-            border-radius: 28px;
+            min-height: 120px;
+            border-radius: 18px;
             overflow: hidden;
-            margin-bottom: 24px;
+            margin-bottom: 20px;
             display: flex;
-            align-items: flex-end;
+            align-items: center;
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
-            box-shadow: 0 14px 30px rgba(2, 6, 23, 0.14);
-            border: 1px solid rgba(15, 23, 42, 0.1);
+            box-shadow: 0 8px 22px rgba(2, 6, 23, 0.1);
+            border: 1px solid rgba(15, 23, 42, 0.08);
             isolation: isolate;
         }
 
@@ -1278,7 +1276,7 @@
             content: "";
             position: absolute;
             inset: 0;
-            background-color: rgba(4, 47, 46, 0.72);
+            background: linear-gradient(90deg, rgba(4, 47, 46, 0.82) 0%, rgba(4, 47, 46, 0.6) 100%);
             z-index: 1;
         }
 
@@ -1297,10 +1295,10 @@
             position: relative;
             z-index: 2;
             width: 100%;
-            padding: 26px 28px;
+            padding: 14px 20px;
             display: flex;
             flex-direction: column;
-            gap: 8px;
+            gap: 4px;
         }
 
         .category-hero-tag {
@@ -1308,26 +1306,26 @@
             background-color: #eab308;
             border: 1px solid #fef08a;
             color: #042f2e;
-            font-size: 11.5px;
+            font-size: 10.5px;
             font-weight: 900;
-            padding: 4px 14px;
+            padding: 2px 10px;
             border-radius: 999px;
-            letter-spacing: 0.3px;
+            letter-spacing: 0.2px;
         }
 
         .category-hero-title {
-            font-size: 28px;
+            font-size: 20px;
             font-weight: 900;
             color: #ffffff;
-            line-height: 1.25;
+            line-height: 1.2;
         }
 
         .category-hero-desc {
-            font-size: 14.5px;
+            font-size: 12.5px;
             font-weight: 600;
             color: #f8fafc;
             max-width: 760px;
-            line-height: 1.6;
+            line-height: 1.4;
         }
 
         .category-hero-pills {
@@ -1341,9 +1339,9 @@
             background-color: #052623;
             border: 1px solid rgba(255, 255, 255, 0.16);
             color: #fef08a;
-            font-size: 11.5px;
+            font-size: 10.5px;
             font-weight: 700;
-            padding: 3px 11px;
+            padding: 2px 9px;
             border-radius: 999px;
         }
 
@@ -1422,6 +1420,7 @@
             display: grid;
             grid-template-columns: repeat(4, 1fr);
             gap: 20px;
+            min-height: 120px;
         }
 
         /* ========================================================
@@ -1476,7 +1475,7 @@
         .product-img-frame {
             position: relative;
             width: 100%;
-            aspect-ratio: 4 / 3;
+            height: 160px;
             background-color: #f8fafc;
             border-radius: 18px;
             overflow: hidden;
@@ -2130,24 +2129,27 @@
             .liquid-cat-orb img { border-radius: 19px 12px 19px 12px; }
             .liquid-cat-name { font-size: 12px; }
 
-            /* بانر الفئات على الهواتف: ممتد على كامل عرض الشاشة وارتفاع مريح */
+            /* بانر الفئات على الهواتف: نحيف، أنيق وخفيف للغاية */
             .category-hero-banner {
                 width: calc(100% + 36px);
                 margin-right: -18px;
                 margin-left: -18px;
                 border-radius: 0;
-                min-height: 245px;
+                min-height: 110px;
                 border-left: none;
                 border-right: none;
             }
             .category-hero-inner {
-                padding: 24px 20px;
+                padding: 12px 18px;
             }
             .category-hero-title {
-                font-size: 23px;
+                font-size: 18px;
             }
             .category-hero-desc {
-                font-size: 13.5px;
+                font-size: 12px;
+            }
+            .product-img-frame {
+                height: 130px;
             }
 
             .products-showcase { grid-template-columns: repeat(2, 1fr); gap: 12px; }
@@ -2328,12 +2330,11 @@
         <button type="button" class="core-dock-pill is-active" data-dock-target="cold-drinks-anchor" onclick="jumpToCoreCategory('cold-drinks-anchor')">المشروبات الباردة</button>
         <button type="button" class="core-dock-pill" data-dock-target="dairy-anchor" onclick="jumpToCoreCategory('dairy-anchor')">الألبان والأجبان</button>
         <button type="button" class="core-dock-pill" data-dock-target="bakery-anchor" onclick="jumpToCoreCategory('bakery-anchor')"> المخبوزات</button>
-                <button type="button" class="core-dock-pill" data-dock-target="frozen-anchor" onclick="jumpToCoreCategory('frozen-anchor')">المجمدات</button>
+        <button type="button" class="core-dock-pill" data-dock-target="frozen-anchor" onclick="jumpToCoreCategory('frozen-anchor')">المجمدات</button>
         <button type="button" class="core-dock-pill" data-dock-target="grocery-anchor" onclick="jumpToCoreCategory('grocery-anchor')">مواد التموين</button>
         <button type="button" class="core-dock-pill" data-dock-target="sweets-anchor" onclick="jumpToCoreCategory('sweets-anchor')">حلويات ومسليات</button>
         <button type="button" class="core-dock-pill" data-dock-target="kids-anchor" onclick="jumpToCoreCategory('kids-anchor')">قسم الأطفال</button>
         <button type="button" class="core-dock-pill" data-dock-target="homecare-anchor" onclick="jumpToCoreCategory('homecare-anchor')">العناية والمنظفات</button>
-
         <button type="button" class="core-dock-pill" data-dock-target="personal-care-anchor" onclick="jumpToCoreCategory('personal-care-anchor')">الشامبو والمعطرات</button>
         <button type="button" class="core-dock-pill bbq-nav-item" data-dock-target="bbq-anchor" onclick="jumpToCoreCategory('bbq-anchor')">مستلزمات الشواء</button>
     </nav>
@@ -2393,7 +2394,6 @@
                 </button>
             </li>
             <li>
-                   <li>
                 <button type="button" class="side-menu-btn" onclick="focusAndFilterAnchor('frozen-anchor', 'frozen')">
                     <span>قسم المجمدات</span>
                     <span class="side-menu-arrow">←</span>
@@ -2423,7 +2423,7 @@
                     <span class="side-menu-arrow">←</span>
                 </button>
             </li>
-         
+            <li>
                 <button type="button" class="side-menu-btn" onclick="focusAndFilterAnchor('personal-care-anchor', 'personal_care')">
                     <span>الشامبو والمعطرات</span>
                     <span class="side-menu-arrow">←</span>
@@ -2551,7 +2551,7 @@
                     </div>
                     <span class="liquid-cat-name">المخبوزات</span>
                 </div>
-   <div class="liquid-cat-card liq-frozen" onclick="smoothScrollTo('frozen-anchor')">
+                <div class="liquid-cat-card liq-frozen" onclick="smoothScrollTo('frozen-anchor')">
                     <div class="liquid-cat-orb">
                         <img src="https://images.unsplash.com/photo-1562967914-608f82629710?w=300&auto=format&fit=crop&q=60" alt="المجمدات" onerror="handleImgError(this)">
                     </div>
@@ -2568,7 +2568,7 @@
                     <div class="liquid-cat-orb">
                       <img src="https://media.istockphoto.com/id/639434416/photo/bar-of-dark-chocolate-close-up-and-variety-of-candy.jpg?s=2048x2048&w=is&k=20&c=aBKWFKjDpMFHDSLzr_A0zlaILSjG-Xgaty-s8qWmMNY=" alt="الحلويات" onerror="handleImgError(this)">
                     </div>
-                    <span class="liquid-cat-name">الحلويات</span>
+                    <span class="liquid-cat-name">الحلويات والمسليات</span>
                 </div>
 
                 <div class="liquid-cat-card liq-kids" onclick="smoothScrollTo('kids-anchor')">
@@ -2584,8 +2584,6 @@
                     </div>
                     <span class="liquid-cat-name">المنظفات</span>
                 </div>
-
-             
 
                 <div class="liquid-cat-card liq-personal-care" onclick="smoothScrollTo('personal-care-anchor')">
                     <div class="liquid-cat-orb">
@@ -2603,23 +2601,24 @@
             </div>
         </div>
 
-        <!-- أقسام المنتجات الأساسية مع بانرات خلفية ممتدة توضح محتوى كل فئة -->
+        <!-- أقسام المنتجات الأساسية مع بانرات خلفية ممتدة ونحيفة -->
         <div id="core-categories-zone">
+            <!-- قسم المشروبات الباردة والمثلجات المستقر تماماً -->
             <section id="cold-drinks-anchor" class="core-category-section" data-cat-key="cold_drinks">
                 <div class="category-hero-banner" style="background-image: url('https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=1200&auto=format&fit=crop&q=80');">
                     <div class="category-hero-inner">
                         <span class="category-hero-tag">انتعاش بارد على مدار الساعة</span>
                         <h3 class="category-hero-title">المشروبات الباردة والمثلجات</h3>
-                        <p class="category-hero-desc">تشكيلة واسعة من العصائر المشروبات الغازية، المياه المعدنية والمثلجات  .</p>
-               
+                        <p class="category-hero-desc">تشكيلة واسعة من العصائر، المشروبات الغازية، المياه المعدنية والمثلجات.</p>
                     </div>
                 </div>
                 <div class="subcategory-filters">
                     <button type="button" class="filter-btn active" onclick="filterCategoryProducts(this, 'cold_drinks', 'all')">الكل</button>
-                    <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'cold_drinks', 'juices')">  المشروبات الغازية</button>
-                    <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'cold_drinks', 'soda')">  العصائر</button>
-                          <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'cold_drinks', 'mae')">  المياه</button>
-                   <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'cold_drinks', 'tlg')">  المثلجات</button>
+                    <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'cold_drinks', 'juices')">العصائر والمشروبات</button>
+                    <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'cold_drinks', 'soda')">المشروبات الغازية</button>
+                    <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'cold_drinks', 'mae')">المياه</button>
+                    <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'cold_drinks', 'tlg')">المثلجات</button>
+                </div>
                 <div class="products-showcase" id="container-cold_drinks"></div>
             </section>
 
@@ -2628,17 +2627,16 @@
                     <div class="category-hero-inner">
                         <span class="category-hero-tag">منتجات طازجة يوميًا</span>
                         <h3 class="category-hero-title">الألبان والأجبان</h3>
-                        <p class="category-hero-desc">يحتوي هذا القسم على الحليب الطازج، الأجبان البيضاء والصفراء، الكوتج، اللبنة، الشمينت، والمنكهات  .</p>
-                   
+                        <p class="category-hero-desc">الحليب الطازج، الأجبان البيضاء والصفراء، اللبنة، والمنكهات.</p>
                     </div>
                 </div>
                 <div class="subcategory-filters">
                     <button type="button" class="filter-btn active" onclick="filterCategoryProducts(this, 'dairy', 'all')">الكل</button>
-                    <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'dairy', 'white_cheese')"> الحليب ومشقاته</button>
+                    <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'dairy', 'white_cheese')"> الحليب ومشتقتاته</button>
                     <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'dairy', 'yellow_cheese')"> الاجبان</button>
-                     <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'dairy', 'kshda')"> الزبدة والقشطة</button>
-                    <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'dairy', 'yogurt')"> يوغورت بانواعه</button>
-                      <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'dairy', 'brla')">  شوكو وبرله</button>
+                    <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'dairy', 'kshda')"> الزبدة والقشطة</button>
+                    <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'dairy', 'yogurt')"> يوغورت بأنواعه</button>
+                    <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'dairy', 'brla')"> شوكو وبرله</button>
                 </div>
                 <div class="products-showcase" id="container-dairy"></div>
             </section>
@@ -2646,33 +2644,21 @@
             <section id="bakery-anchor" class="core-category-section" data-cat-key="bakery">
                 <div class="category-hero-banner" style="background-image: url('https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1200&auto=format&fit=crop&q=80');">
                     <div class="category-hero-inner">
-   
-                        <h3 class="category-hero-title">  جميع انواع الخبز الطازج</h3>
-                        <p class="category-hero-desc">    لصباح ابكر </p>
-                        <div class="category-hero-pills">
-                            <span class="category-hero-pill"> بيتا </span>
-                            <span class="category-hero-pill">  باجيت  </span>
-                            <span class="category-hero-pill">صاج </span>
-                        </div>
+                        <span class="category-hero-tag">طازج من الفرن</span>
+                        <h3 class="category-hero-title">جميع أنواع الخبز الطازج</h3>
+                        <p class="category-hero-desc">خبز قمح، بيتا، باجيت وصاج لصباح أبكر وأجمل.</p>
                     </div>
                 </div>
                 <div class="products-showcase" id="container-bakery"></div>
             </section>
 
-
-  <!-- قسم المجمدات -->
+            <!-- قسم المجمدات -->
             <section id="frozen-anchor" class="core-category-section" data-cat-key="frozen">
                 <div class="category-hero-banner" style="background-image: url('https://images.unsplash.com/photo-1562967914-608f82629710?w=1200&auto=format&fit=crop&q=80');">
                     <div class="category-hero-inner">
                         <span class="category-hero-tag">طازج ومجمد بعناية</span>
                         <h3 class="category-hero-title">قسم المجمدات</h3>
-                        <p class="category-hero-desc">تشكيلة متنوعة من الشنيتسل المقرمش، اللحوم والدواجن المجمدة، الخضروات، والبطاطس الجاهزة للقلي.</p>
-                        <div class="category-hero-pills">
-                            <span class="category-hero-pill">شنيتسل ونقانق</span>
-                            <span class="category-hero-pill">خضروات وبطاطس</span>
-                            <span class="category-hero-pill">معجنات مجمدة</span>
-                            <span class="category-hero-pill">  سمك </span>
-                        </div>
+                        <p class="category-hero-desc">تشكيلة من الشنيتسل المقرمش، اللحوم، الخضروات والبطاطس.</p>
                     </div>
                 </div>
                 <div class="subcategory-filters">
@@ -2680,24 +2666,17 @@
                     <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'frozen', 'schnitzel')">شنيتسل ومقليات</button>
                     <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'frozen', 'frozen_veggies')">خضروات وبطاطس</button>
                     <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'frozen', 'frozen_pastries')">معجنات وبوريكس</button>
-                    <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'frozen', 'ice_cream')"> سمك</button>
+                    <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'frozen', 'ice_cream')"> أسماك</button>
                 </div>
                 <div class="products-showcase" id="container-frozen"></div>
             </section>
-
 
             <section id="grocery-anchor" class="core-category-section" data-cat-key="grocery">
                 <div class="category-hero-banner" style="background-image: url('https://images.unsplash.com/photo-1542838132-92c53300491e?w=1200&auto=format&fit=crop&q=80');">
                     <div class="category-hero-inner">
                         <span class="category-hero-tag">أساسيات كل بيت</span>
                         <h3 class="category-hero-title">مواد التموين</h3>
-                        <p class="category-hero-desc">كل ما يحتاجه مطبخك من الأرز الفاخر، البقوليات والعدس، المكرونة، زيوت الطهي، المعلبات، السكر والقهوة العربية.</p>
-                        <div class="category-hero-pills">
-                            <span class="category-hero-pill">الحبوب والنشويات</span>
-                            <span class="category-hero-pill">المعلبات والصلصات</span>
-                            <span class="category-hero-pill">الزيوت والقهوة</span>
-                            <span class="category-hero-pill">لوازم المطبخ والأكياس</span>
-                        </div>
+                        <p class="category-hero-desc">الأرز، البقوليات، المكرونة، زيوت الطهي، المعلبات، السكر والقهوة.</p>
                     </div>
                 </div>
                 <div class="subcategory-filters">
@@ -2706,8 +2685,8 @@
                     <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'grocery', 'canned')">المعلبات والصلصات</button>
                     <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'grocery', 'drinks')">الشاي والقهوة</button>
                     <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'grocery', 'oils')">الزيوت</button>
-                       <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'grocery', 'bhr')">بهارات وتوابل</button>
-                    <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'grocery', 'kitchen_essentials')">لوازم المطبخ والأكياس</button>
+                    <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'grocery', 'bhr')">بهارات وتوابل</button>
+                    <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'grocery', 'kitchen_essentials')">لوازم المطبخ</button>
                 </div>
                 <div class="products-showcase" id="container-grocery"></div>
             </section>
@@ -2717,13 +2696,7 @@
                     <div class="category-hero-inner">
                         <span class="category-hero-tag">متعة الضيافة والتسلية</span>
                         <h3 class="category-hero-title">حلويات ومسليات</h3>
-                        <p class="category-hero-desc">تشكيلة غنية من الشوكولاتة ورقائق الشيبس والمقرمشات المتنوعة.</p>
-                        <div class="category-hero-pills">
-                            <span class="category-hero-pill">شيبس ومقرمشات</span>
-                            <span class="category-hero-pill">شوكولاتة وحلويات</span>
-                            <span class="category-hero-pill"> كعك وبسكويت</span>
-                               <span class="category-hero-pill">  مكسرات </span>
-                        </div>
+                        <p class="category-hero-desc">تشكيلة غنية من الشوكولاتة، الشيبس والمقرمشات المتنوعة.</p>
                     </div>
                 </div>
                 <div class="subcategory-filters">
@@ -2731,30 +2704,21 @@
                     <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'sweets', 'chips')">شيبس ومقرمشات</button>
                     <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'sweets', 'chocolate')">شوكولاتة وحلويات</button>
                     <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'sweets', 'biscuits')">بسكويت وكعك</button>
-                     <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'sweets', 'ggg')"> مكسرات</button>
+                    <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'sweets', 'ggg')"> مكسرات</button>
                 </div>
                 <div class="products-showcase" id="container-sweets"></div>
             </section>
-
-       
-              
 
             <section id="homecare-anchor" class="core-category-section" data-cat-key="homecare">
                 <div class="category-hero-banner" style="background-image: url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=1200&auto=format&fit=crop&q=80');">
                     <div class="category-hero-inner">
                         <span class="category-hero-tag">نظافة وانتعاش يدوم</span>
                         <h3 class="category-hero-title">العناية بالمنزل والمنظفات</h3>
-                        <p class="category-hero-desc">يحتوي على مساحيق وسوائل الغسيل، سوائل الجلي، المطهرات ومعطرات الأرضيات والأسطح، والمنتجات الورقية والمناديل.</p>
-                        <div class="category-hero-pills">
-                            <span class="category-hero-pill">العناية بالملابس</span>
-                            <span class="category-hero-pill">المطهرات والمنظفات</span>
-                            <span class="category-hero-pill"> الورقيات والمناديل </span>
-                        </div>
+                        <p class="category-hero-desc">مساحيق الغسيل، سوائل الجلي، المطهرات والمنتجات الورقية.</p>
                     </div>
                 </div>
                 <div class="subcategory-filters">
                     <button type="button" class="filter-btn active" onclick="filterCategoryProducts(this, 'homecare', 'all')">الكل</button>
-                    
                     <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'homecare', 'laundry')">العناية بالملابس</button>
                     <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'homecare', 'cleaners')">المطهرات والمنظفات</button>
                     <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'homecare', 'papers')"> الورقيات والمناديل</button>
@@ -2762,22 +2726,13 @@
                 <div class="products-showcase" id="container-homecare"></div>
             </section>
 
-          
-
             <!-- قسم الشامبو والمعطرات والعناية الشخصية -->
             <section id="personal-care-anchor" class="core-category-section" data-cat-key="personal_care">
                 <div class="category-hero-banner" style="background-image: url('https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=1200&auto=format&fit=crop&q=80');">
                     <div class="category-hero-inner">
                         <span class="category-hero-tag">عناية وانتعاش يومي</span>
                         <h3 class="category-hero-title">الشامبو والمعطرات</h3>
-                        <p class="category-hero-desc">كل ما يلزم للعناية الشخصية من الشامبو والبلسم، معجون الأسنان، مزيلات العرق، أدوات الحلاقة، والعطور الفاخرة.</p>
-                        <div class="category-hero-pills">
-                            <span class="category-hero-pill">الشامبوهات</span>
-                            <span class="category-hero-pill">معجون الأسنان</span>
-                            <span class="category-hero-pill">مزيل العرق</span>
-                            <span class="category-hero-pill">أدوات الحلاقة</span>
-                            <span class="category-hero-pill">العطور</span>
-                        </div>
+                        <p class="category-hero-desc">الشامبو والبلسم، معجون الأسنان، مزيلات العرق والعطور.</p>
                     </div>
                 </div>
                 <div class="subcategory-filters">
@@ -2799,34 +2754,24 @@
                 <button type="button" id="toggle-bbq-section-btn" class="bbq-visibility-toggle-btn" onclick="toggleBbqSectionVisibility()">إخفاء قسم الشواء</button>
             </div>
 
-
-     <!-- قسم الأطفال الجديد وفلاتره -->
+            <!-- قسم الأطفال -->
             <section id="kids-anchor" class="core-category-section" data-cat-key="kids">
                 <div class="category-hero-banner" style="background-image: url('https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=1200&auto=format&fit=crop&q=80');">
                     <div class="category-hero-inner">
                         <span class="category-hero-tag">رعاية متكاملة لصغاركم</span>
                         <h3 class="category-hero-title">قسم الأطفال</h3>
-                        <p class="category-hero-desc">يحتوي قسم الأطفال على حليب الرضع والسيريلاك، الحفاضات والمناديل المبللة، مستلزمات الاستحمام والعناية بالبشرة، بالإضافة إلى سناكات وألعاب الأطفال.</p>
-                        <div class="category-hero-pills">
-                            <span class="category-hero-pill">حليب وطعام الأطفال</span>
-                            <span class="category-hero-pill">حفاضات ومناديل</span>
-                            <span class="category-hero-pill">العناية بالطفل</span>
-                            <span class="category-hero-pill">سناكات وألعاب</span>
-                        </div>
+                        <p class="category-hero-desc">حليب الرضع والسيريلاك، الحفاضات والمناديل، ومستلزمات العناية.</p>
                     </div>
                 </div>
-
-  <div class="subcategory-filters">
+                <div class="subcategory-filters">
                     <button type="button" class="filter-btn active" onclick="filterCategoryProducts(this, 'kids', 'all')">الكل</button>
                     <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'kids', 'baby_food')">حليب وطعام الأطفال</button>
                     <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'kids', 'diapers')">حفاضات ومناديل</button>
-                    <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'kids', 'baby_care')"> مستلزمات اساسية ز</button>
+                    <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'kids', 'baby_care')"> مستلزمات أساسية</button>
                     <button type="button" class="filter-btn" onclick="filterCategoryProducts(this, 'kids', 'kids_snacks')">سناكات وألعاب</button>
                 </div>
                 <div class="products-showcase" id="container-kids"></div>
             </section>
-
-
 
             <!-- قسم مستلزمات الشواء القابل للإظهار والإخفاء -->
             <section id="bbq-anchor" class="core-category-section" data-cat-key="bbq">
@@ -2834,13 +2779,7 @@
                     <div class="category-hero-inner">
                         <span class="category-hero-tag">تجهيزات الشواء والرحلات</span>
                         <h3 class="category-hero-title">مستلزمات الشواء</h3>
-                        <p class="category-hero-desc">كل ما تحتاجه لجلسات الشواء والرحلات من الفحم الطبيعي، مشعلات النار، الأسياخ والشبك، وأدوات التقديم والصلصات.</p>
-                        <div class="category-hero-pills">
-                            <span class="category-hero-pill">فحم ومشعلات</span>
-                            <span class="category-hero-pill">أسياخ وشبك شواء</span>
-                            <span class="category-hero-pill">أطباق وأدوات سفري</span>
-                            <span class="category-hero-pill">توابل وصلصات الشواء</span>
-                        </div>
+                        <p class="category-hero-desc">الفحم الطبيعي، مشعلات النار، الأسياخ والشبك، وأدوات التقديم والصلصات.</p>
                     </div>
                 </div>
                 <div class="subcategory-filters">
@@ -2900,7 +2839,7 @@
                         </span>
                         <span>
                             <span>اتصل بنا مباشرة</span>
-                            <span class="apple-action-sub">0500000000</span>
+                            <span class="apple-action-sub">0524310286</span>
                         </span>
                     </span>
                     <span class="apple-action-chevron">←</span>
@@ -2943,13 +2882,11 @@
             
             let originalSrc = imgElement.getAttribute('src') || '';
             
-            // إضافة نقطة ومسار نسبي إذا كان مفقوداً
             if (originalSrc.startsWith('images/')) {
                 imgElement.src = './' + originalSrc;
                 return;
             }
             
-            // تجربة الامتدادات التبادلية بحال كانت غير مسبوقة
             if (originalSrc.endsWith('.jpg')) {
                 imgElement.src = originalSrc.replace('.jpg', '.png');
             } else if (originalSrc.endsWith('.png')) {
@@ -2962,25 +2899,24 @@
         }
 
         // ========================================================
-        // قاعدة بيانات المنتجات مع ميزة التوفر (available: true/false)
-        // والعروض الذكية (featured: true, offerLabel, oldPrice)
+        // قاعدة بيانات المنتجات المستقرة
         // ========================================================
         const storeProductsDatabase = {
              cold_drinks: [
-                 { id: 183, name: "كوكولا ", price: 7.00, sub: "juices", img: "images/w77.jpg", available: true, featured: true, offerLabel: "الأكثر طلبًا • مشروبات باردة" },
-                 { id: 184, name: "مشروب منعش", price: 7.00, sub: "juices", img: "images/0.jpg", available: true },
-                 { id: 185, name: "عصير فواكه", price: 7.00, sub: "juices", img: "images/w78.png", available: true },
-                 { id: 187, name: "سبرايت ليمون", price: 7.00, sub: "soda", img: "images/w81.png", available: true },
-                 { id: 188, name: "شويبس مشروب فواكة استوائية", price: 7.00, sub: "juices", img: "images/w82.png", available: true },
-                 { id: 189, name: "شويبس مشروب التفاح", price: 7.00, sub: "juices", img: "images/w83.png", available: true },
-                 { id: 194, name: "مشروب شويبس عنب", price: 7.00, sub: "juices", img: "./images/w84.webp", available: true },
-                 { id: 175, name: "عصير بارد", price: 7.00, sub: "juices", img: "./images/w70.png", available: true },
-                 { id: 176, name: "مشروب الطاقة", price: 7.00, sub: "soda", img: "./images/w71.jpg", available: true },
-                 { id: 177, name: "مشروب حمضيات", price: 7.00, sub: "soda", img: "./images/w72.webp", available: true },
-                 { id: 178, name: "ماء صودا", price: 7.00, sub: "soda", img: "./images/w73.jpg", available: true },
-                 { id: 180, name: "عصير طبيعي", price: 7.00, sub: "juices", img: "./images/w74.jpg", available: true },
-                 { id: 181, name: "مشروب غازي", price: 7.00, sub: "soda", img: "./images/w75.jpg", available: true },
-                 { id: 182, name: "عصير مكس", price: 7.00, sub: "juices", img: "images/w76.png", available: true }
+                 { id: 183, name: "كوكاكولا بارد", price: 7.00, sub: "soda", img: "images/w77.jpg", available: true, featured: true, offerLabel: "الأكثر طلبًا • مشروبات باردة" },
+                 { id: 184, name: "مشروب راني منعش", price: 7.00, sub: "juices", img: "images/0.jpg", available: true },
+                 { id: 185, name: "عصير فواكه مشكل", price: 7.00, sub: "juices", img: "images/w78.png", available: true },
+                 { id: 187, name: "سبرايت ليمون منعش", price: 7.00, sub: "soda", img: "images/w81.png", available: true },
+                 { id: 188, name: "شويبس فواكه استوائية", price: 7.00, sub: "juices", img: "images/w82.png", available: true },
+                 { id: 189, name: "شويبس تفاح منعش", price: 7.00, sub: "juices", img: "images/w83.png", available: true },
+                 { id: 194, name: "شويبس عنب", price: 7.00, sub: "juices", img: "./images/w84.webp", available: true },
+                 { id: 175, name: "عصير طبيعي بارد", price: 7.00, sub: "juices", img: "./images/w70.png", available: true },
+                 { id: 176, name: "مشروب طاقة بارد", price: 7.00, sub: "soda", img: "./images/w71.jpg", available: true },
+                 { id: 177, name: "مشروب حمضيات منعش", price: 7.00, sub: "soda", img: "./images/w72.webp", available: true },
+                 { id: 178, name: "مياه صودا غازية", price: 7.00, sub: "mae", img: "./images/w73.jpg", available: true },
+                 { id: 180, name: "مياه معدنية نقية", price: 4.00, sub: "mae", img: "./images/w74.jpg", available: true },
+                 { id: 181, name: "آيس كريم ومثلجات متنوعة", price: 5.00, sub: "tlg", img: "./images/w75.jpg", available: true },
+                 { id: 182, name: "عصير مكس فواكه", price: 7.00, sub: "juices", img: "images/w76.png", available: true }
              ],
             dairy: [
                 { id: 101, name: "جبنة بيضاء بنسبة 9% دهون ", price: 7.00, sub: "white_cheese", img: "https://noyhasade.b-cdn.net/wp-content/uploads/2026/03/7290000047942_600.jpg", available: true, featured: true, offerLabel: "عرض خاص • طازج يوميًا", oldPrice: 9.00 },
@@ -3000,30 +2936,30 @@
                 { id: 115, name: "גבנת שמנת / شمينت جبنه طبيعية دسم%25", price: 7.00, sub: "white_cheese", img: "./images/w9.jpg", available: true },
                 { id: 116, name: "جبنه / SKY Cheese", price: 7.00, sub: "white_cheese", img: "./images/w10.webp", available: true },
                 { id: 117, name: "شمينت عاديه%15دسم", price: 3.00, sub: "white_cheese", img: "./images/w12.jpg", available: true },
-                { id: 118, name: "كريمة كعك %32 دسم / שמנת מתוקה 250מ'ל", price: 5.00, sub: "white_cheese", img: "./images/w13.jpg", available: true },
-                { id: 119, name: "كريمة للطبخ %15 دسم / שמנת מתוקה 250מ'ל", price: 5.00, sub: "white_cheese", img: "./images/w14.jpg", available: true },
+                { id: 118, name: "كريمة كعك %32 دسم / שמנת מתוקה 250מ'ל", price: 5.00, sub: "kshda", img: "./images/w13.jpg", available: true },
+                { id: 119, name: "كريمة للطبخ %15 دسم / שמנת מתוקה 250מ'ל", price: 5.00, sub: "kshda", img: "./images/w14.jpg", available: true },
                 { id: 120, name: "شمينت %27 دسم", price: 5.00, sub: "white_cheese", img: "./images/w15.jpg", available: true },
-                { id: 121, name: "אשל תנובה לבן %4.5 שומן", price: 4.00, sub: "white_cheese", img: "./images/w16.jpg", available: true },
-                { id: 122, name: "حليب شتراوس 2لتر/ חלב מועשר 2לטר", price: 7.00, sub: "yogurt", img: "./images/w17.png", available: true },
-                { id: 123, name: "حليب شتراوس 1 لتر 1%دسم / חלב מועשר 1 לטר %1 שומן ", price: 7.00, sub: "yogurt", img: "./images/w18.webp", available: true },
-                { id: 124, name: "حليب شتراوس 1 لتر 3%دسم / חלב מועשר 1 לטר 3% שומן ", price: 7.00, sub: "yogurt", img: "./images/w19.png", available: true },
-                { id: 125, name: "נטול לקטוז חלב %2שומן 1לטר", price: 7.00, sub: "yogurt", img: "./images/w20.jpg", available: true },
-                { id: 126, name: "חלב טרה 2% שומן حليب ", price: 7.00, sub: "yogurt", img: "./images/w21.webp", available: true },
-                { id: 127, name: "حليب %4 دسم", price: 7.00, sub: "yogurt", img: "./images/w22.jpg", available: true },
-                { id: 128, name: "حليب طازا %3 دسم", price: 7.00, sub: "yogurt", img: "./images/w23.jpg", available: true },
-                { id: 129, name: "شوكه 1 لتر /שוקו ", price: 10.00, sub: "yogurt", img: "images/w24.png", available: true },
-                { id: 130, name: "שוקו /شوكه صغيره", price: 5.00, sub: "yogurt", img: "./images/w25.jpg", available: true },
-                { id: 131, name: "شوكو صغيره%1.5 دسم", price: 3.00, sub: "yogurt", img: "images/w26.png", available: true },
+                { id: 121, name: "אשל תנובה לבן %4.5 שומן", price: 4.00, sub: "yogurt", img: "./images/w16.jpg", available: true },
+                { id: 122, name: "حليب شتراوس 2لتر/ חלב מועשר 2לטר", price: 7.00, sub: "white_cheese", img: "./images/w17.png", available: true },
+                { id: 123, name: "حليب شتراوس 1 لتر 1%دسم / חלב מועשר 1 לטר %1 שומן ", price: 7.00, sub: "white_cheese", img: "./images/w18.webp", available: true },
+                { id: 124, name: "حليب شتراوس 1 لتر 3%دسم / חלב מועשר 1 לטר 3% שומן ", price: 7.00, sub: "white_cheese", img: "./images/w19.png", available: true },
+                { id: 125, name: "נטול לקטוז חלב %2שומן 1לטר", price: 7.00, sub: "white_cheese", img: "./images/w20.jpg", available: true },
+                { id: 126, name: "חלב טרה 2% שומן حليب ", price: 7.00, sub: "white_cheese", img: "./images/w21.webp", available: true },
+                { id: 127, name: "حليب %4 دسم", price: 7.00, sub: "white_cheese", img: "./images/w22.jpg", available: true },
+                { id: 128, name: "حليب طازا %3 دسم", price: 7.00, sub: "white_cheese", img: "./images/w23.jpg", available: true },
+                { id: 129, name: "شوكه 1 لتر /שוקו ", price: 10.00, sub: "brla", img: "images/w24.png", available: true },
+                { id: 130, name: "שוקו /شوكه صغيره", price: 5.00, sub: "brla", img: "./images/w25.jpg", available: true },
+                { id: 131, name: "شوكو صغيره%1.5 دسم", price: 3.00, sub: "brla", img: "images/w26.png", available: true },
                 { id: 132, name: "PRO / مشروب القهوة مع بروتين", price: 8.00, sub: "yogurt", img: "./images/w27.jpg", available: true },
                 { id: 133, name: "GO /مشروب قهوة مثلج ", price: 8.00, sub: "yogurt", img: "./images/w28.jpg", available: true },
                 { id: 134, name: "حمص صغير ", price: 5.00, sub: "white_cheese", img: "./images/w29.webp", available: true },
-                { id: 135, name: "דני /برلة صفراء", price: 3.00, sub: "yogurt", img: "./images/w30.jpg", available: true },
-                { id: 136, name: "برلة سوداء /דני", price: 3.00, sub: "yogurt", img: "./images/w31.jpg", available: true },
-                { id: 137, name: "حلوه مغطاة بشكلاته %4.5 دهون / דנןנה", price: 5.00, sub: "yogurt", img: "./images/w32.jpg", available: true },
-                { id: 138, name: "برلة زبادي بنكهة الفراوله %3 دهون", price: 3.00, sub: "yogurt", img: "./images/w33.png", available: true },
-                { id: 139, name: "برلة مع شكولاته الراس", price: 7.00, sub: "yogurt", img: "./images/w34.webp", available: true },
-                { id: 140, name: "برله بدون شكلاتة الراس", price: 5.00, sub: "yogurt", img: "./images/w35.jpg", available: true },
-                { id: 141, name: "גמאדים / قماديم اطفال ", price: 3.00, sub: "yogurt", img: "images/w36.png", available: true },
+                { id: 135, name: "דני /برلة صفراء", price: 3.00, sub: "brla", img: "./images/w30.jpg", available: true },
+                { id: 136, name: "برلة سوداء /דני", price: 3.00, sub: "brla", img: "./images/w31.jpg", available: true },
+                { id: 137, name: "حلوه مغطاة بشكلاته %4.5 دهون / דנןנה", price: 5.00, sub: "brla", img: "./images/w32.jpg", available: true },
+                { id: 138, name: "برلة زبادي بنكهة الفراوله %3 دهون", price: 3.00, sub: "brla", img: "./images/w33.png", available: true },
+                { id: 139, name: "برلة مع شكولاته الراس", price: 7.00, sub: "brla", img: "./images/w34.webp", available: true },
+                { id: 140, name: "برله بدون شكلاتة الراس", price: 5.00, sub: "brla", img: "./images/w35.jpg", available: true },
+                { id: 141, name: "גמאדים / قماديم اطفال ", price: 3.00, sub: "brla", img: "images/w36.png", available: true },
                 { id: 142, name: "yaplait / مشروب الفراولة ", price: 5.00, sub: "yogurt", img: "./images/w37.jpg", available: true },
                 { id: 143, name: "مشروب زبادي דנונה", price: 7.00, sub: "yogurt", img: "./images/w38.jpg", available: true }
             ],
@@ -3076,7 +3012,7 @@
                 { id: 803, name: "بطاطس مقلية مجمدة جاهزة 1.5 كجم", price: 16.00, sub: "frozen_veggies", img: "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400", available: true },
                 { id: 804, name: "بازيلاء وجزر مجمدة طازجة 800 جم", price: 11.00, sub: "frozen_veggies", img: "https://images.unsplash.com/photo-1592394533824-9440e5d68530?w=400", available: true },
                 { id: 805, name: "بوريكس جبنة وبطاطس مجمد للخبز", price: 19.00, sub: "frozen_pastries", img: "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400", available: true },
-                { id: 806, name: "بوظة عائلية بنكهة الفانيلا والشوكولاتة", price: 22.00, sub: "ice_cream", img: "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400", available: true }
+                { id: 806, name: "سمك فيليه فاخر مجمد", price: 22.00, sub: "ice_cream", img: "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400", available: true }
             ],
             personal_care: [
                 { id: 901, name: "شامبو للشعر بالعسل والكيراتين 700 مل", price: 18.00, sub: "shampoo", img: "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=400", available: true, featured: true, offerLabel: "عناية وانتعاش • شامبو", oldPrice: 22.00 },
@@ -3307,8 +3243,7 @@
         }
 
         // ========================================================
-        // عرض المنتجات وتفعيل خيار الإغلاق التلقائي ذكياً عند الانتقال
-        // + إظهار حالة عدم التوفر للزبون
+        // عرض المنتجات بأسلوب مستقر ومحمي
         // ========================================================
         function initializeAllShowcases() {
             Object.keys(storeProductsDatabase).forEach(catKey => {
@@ -3460,7 +3395,7 @@
         }
 
         // ========================================================
-        // مراقبة دخول وخروج الأقسام الأساسية لتفعيل القائمة العائمة وسلايدر الفئات وتفريغ الأقسام
+        // مراقبة دخول وخروج الأقسام الأساسية
         // ========================================================
         (function initCoreCategoriesFloatingDock() {
             const dock = document.getElementById('tanqar-core-floating-dock');
@@ -4036,7 +3971,6 @@
             const smartProductSlides = [];
             Object.entries(storeProductsDatabase).forEach(([catKey, items]) => {
                 items.forEach(prod => {
-                    // يضمن السلايدر الذكي عرض المنتجات المهمة والمتوفرة فقط تلقائيًا
                     if (prod.featured === true && prod.available !== false) {
                         smartProductSlides.push({
                             type: "product",
@@ -4170,7 +4104,6 @@
             if (prevBtn) prevBtn.addEventListener('click', () => goToSlide(currentIdx - 1));
             if (nextBtn) nextBtn.addEventListener('click', () => goToSlide(currentIdx + 1));
 
-            // إيقاف المؤقت بذكاء عند تمرير المؤشر أو التفاعل مع البطاقة
             if (cardEl) {
                 cardEl.addEventListener('mouseenter', () => { isPaused = true; });
                 cardEl.addEventListener('mouseleave', () => { isPaused = false; });
@@ -4180,7 +4113,6 @@
                 }, { passive: true });
             }
 
-            // دعم السحب باللمس يمينًا ويسارًا على الهواتف
             let touchStartX = 0;
             if (wrapperEl) {
                 wrapperEl.addEventListener('touchstart', (e) => {
@@ -4280,7 +4212,7 @@
                 bbqSection.classList.toggle('is-hidden-section', isHidden);
             }
             if (toggleBtn) {
-                toggleBtn.textContent = isHidden ? 'إظهار قسم الشواء' : 'إخفاء قسم الشواء';
+                toggleBtn.textContent = isHidden ? 'إظهر قسم الشواء' : 'إخفاء قسم الشواء';
             }
             navItems.forEach(el => {
                 el.style.display = isHidden ? 'none' : '';
