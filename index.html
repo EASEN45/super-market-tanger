@@ -3905,34 +3905,57 @@
             setTimeout(() => { if (loader && loader.parentNode) loader.remove(); }, 360);
         }
 
-        function handleImgError(imgElement) {
-            if (!imgElement || imgElement.dataset.hasFailed) {
-                imgElement.src = FALLBACK_IMG;
-                return;
-            }
-            imgElement.dataset.hasFailed = "true";
-            let originalSrc = imgElement.getAttribute('src') || '';
-            if (originalSrc.startsWith('images/')) {
-                imgElement.src = './' + originalSrc;
-                return;
-            }
-            if (originalSrc.endsWith('.jpg')) {
-                imgElement.src = originalSrc.replace('.jpg', '.png');
-            } else if (originalSrc.endsWith('.png')) {
-                imgElement.src = originalSrc.replace('.png', '.webp');
-            } else if (originalSrc.endsWith('.webp')) {
-                imgElement.src = originalSrc.replace('.webp', '.jpg');
-            } else {
-                imgElement.src = FALLBACK_IMG;
-            }
-        }
+      function handleImgError(imgElement) {
+    if (!imgElement) return;
 
+    const step = Number(imgElement.dataset.retryStep || 0);
+    imgElement.dataset.retryStep = String(step + 1);
+
+    const rawSrc = imgElement.getAttribute('src') || '';
+    if (!rawSrc || rawSrc.startsWith('data:')) {
+        imgElement.src = FALLBACK_IMG;
+        return;
+    }
+
+    // المحاولة الأولى: تجربة ./ إذا لم يبدأ بها المسار
+    if (step === 0 && rawSrc.startsWith('images/')) {
+        imgElement.src = './' + rawSrc;
+        return;
+    }
+
+    // المحاولة الثانية: تجربة نفس المسار بأحرف صغيرة للامتداد
+    const cleanPath = rawSrc.replace(/^\.\//, '');
+    const dotIdx = cleanPath.lastIndexOf('.');
+    const baseName = dotIdx !== -1 ? cleanPath.slice(0, dotIdx) : cleanPath;
+    const ext = dotIdx !== -1 ? cleanPath.slice(dotIdx) : '';
+
+    if (step === 1 && ext && ext !== ext.toLowerCase()) {
+        imgElement.src = './' + baseName + ext.toLowerCase();
+        return;
+    }
+
+    // المحاولة الثالثة والرابعة: تجربة امتدادات شائعة (.jpg, .png, .webp)
+    const fallbackExts = ['.jpg', '.png', '.webp'];
+    const extIndex = step - 2;
+    if (extIndex >= 0 && extIndex < fallbackExts.length) {
+        const candidateExt = fallbackExts[extIndex];
+        if (ext.toLowerCase() !== candidateExt) {
+            imgElement.src = './' + baseName + candidateExt;
+            return;
+        }
+        imgElement.dataset.retryStep = String(step + 1);
+        handleImgError(imgElement);
+        return;
+    }
+
+    imgElement.src = FALLBACK_IMG;
+}
         const storeProductsDatabase = {
              cold_drinks: [
                  { id: 183, name: "كوكولا ", price: 7.00, sub: "aaa", img: "images/w77.JPG", available: true, featured: true, offerLabel: "الأكثر طلبًا • مشروبات باردة" },
                  { id: 184, name: "مشروب منعش", price: 7.00, sub: "aaa", img: "./images/w78.PNG", available: true },
                  { id: 185, name: "عصير فواكه", price: 7.00, sub: "aaa", img: "./images/w79.png", available: true },
-                 { id: 187, name: "سبرايت ليمون", price: 7.00, sub: "aaa", img: "./images/w80.png", available: true },
+                 { id: 187, name: "سبرايت ليمون", price: 7.00, sub: "soda", img: "./images/w80.png", available: true },
                  { id: 188, name: "شويبس مشروب فواكة استوائية", price: 7.00, sub: "aaa", img: "./images/w81.png", available: true },
                  { id: 189, name: "شويبس مشروب التفاح", price: 7.00, sub: "aaa", img: "images/w82.png", available: true },
                  { id: 194, name: "مشروب شويبس عنب", price: 7.00, sub: "aaa", img: "./images/w84.webp", available: true },
